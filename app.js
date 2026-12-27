@@ -29,12 +29,32 @@ function foot(){
  $('learn').className=archive?'':'active';$('archive').className=archive?'active':''
  $('foot').innerHTML='<div class="meter"><div class="bar"><b style="width:'+100*k/cards.length+'%"></b></div>'+k+' von '+cards.length+' entdeckt</div><button onclick="about()">'+(temporary?'Nur in dieser Sitzung · ':'')+'Über das Lernarchiv ↗</button>'
 }
-function about(){dialog.innerHTML='<div style="max-width:540px;padding:20px"><div class="label">Araceae · Entwurf 08</div><h2>Dein Lernarchiv</h2><p>Bestimme das abgebildete Taxon und ordne es einer Unterfamilie zu. Im Stammbaum trägst du die Unterfamilien zu den gezeigten Gattungen ein. Das Diagramm zeigt eine Auswahl taxonomischer Gruppen. Die Knoten im Stammbaum zeigen gemeinsame Vorfahren. Astlängen sind ohne Zeitmaßstab.</p><br><p>„Heimat“ bezeichnet das natürliche Areal nach Plants of the World Online (Kew), Stand Dezember 2026. Ein Entstehungsort lässt sich daraus nicht ableiten. Bei Gattungen gilt das Areal für alle Arten zusammen. Eingeführte Vorkommen sind Beispiele, kein Beleg für dauerhafte Einbürgerung. Ohne Angabe bleibt der Status außerhalb der Heimat offen. Kultur und Handel zählen getrennt.</p><br><p>Die Bildaufgaben beziehen sich auf die dokumentierten Exemplare. Ähnliche Arten und Gartenhybriden können sich auf Fotos gleichen. Zu jeder Karte findest du Bildnachweise und Literaturhinweise. Die Hauptnamen folgen Kew POWO; abweichende Klassifikationen sind möglich. Eine unabhängige fachliche Einzelprüfung steht noch aus. Bei ähnlichen Arten ist das dokumentierte Exemplar gemeint.</p><br><p>Deine Ergebnisse bleiben in diesem Browser. Beim Löschen der Browserdaten gehen sie verloren.</p><button onclick="dialog.close()">Schließen ×</button></div>';dialog.showModal()}
+function about(){dialog.innerHTML='<div style="max-width:540px;padding:20px"><div class="label">Araceae · Entwurf 09</div><h2>Dein Lernarchiv</h2><p>Bestimme das abgebildete Taxon und ordne es einer Unterfamilie zu. Im Stammbaum trägst du die Unterfamilien zu den gezeigten Gattungen ein. Das Diagramm zeigt eine Auswahl taxonomischer Gruppen. Die Knoten im Stammbaum zeigen gemeinsame Vorfahren. Astlängen sind ohne Zeitmaßstab.</p><br><p>„Heimat“ bezeichnet das natürliche Areal nach Plants of the World Online (Kew), Stand Dezember 2026. Ein Entstehungsort lässt sich daraus nicht ableiten. Bei Gattungen gilt das Areal für alle Arten zusammen. Eingeführte Vorkommen sind Beispiele, kein Beleg für dauerhafte Einbürgerung. Ohne Angabe bleibt der Status außerhalb der Heimat offen. Kultur und Handel zählen getrennt.</p><br><p>Die Bildaufgaben beziehen sich auf die dokumentierten Exemplare. Ähnliche Arten und Gartenhybriden können sich auf Fotos gleichen. Zu jeder Karte findest du Bildnachweise und Literaturhinweise. Die Hauptnamen folgen Kew POWO; abweichende Klassifikationen sind möglich. Eine unabhängige fachliche Einzelprüfung steht noch aus. Bei ähnlichen Arten ist das dokumentierte Exemplar gemeint.</p><br><p>Deine Ergebnisse bleiben in diesem Browser. Beim Löschen der Browserdaten gehen sie verloren.</p><button onclick="dialog.close()">Schließen ×</button></div>';dialog.showModal()}
+function photoDimensions(w,h){
+ if(!w||!h)return [200,1]
+ const r=Math.max(.67,Math.min(1.55,w/h))
+ // With cover, both drawn dimensions must stay inside the source pixel dimensions.
+ return [Math.floor(Math.min(w,h*r)),r]
+}
+function fitOrb(img){
+ const orb=img.closest('.orb');if(!orb)return
+ const [w,r]=photoDimensions(img.naturalWidth,img.naturalHeight)
+ orb.style.setProperty('--native-width',w+'px')
+ orb.style.setProperty('--photo-ratio',r)
+ orb.classList.toggle('compact',w<170)
+}
+function photoFailed(img){const orb=img.closest('.orb');if(orb)orb.classList.add('external-failed')}
+function focusPhoto(i){photo=i;if(!detail)q.photo=i;zoom()}
 function visual(c){
- return '<div class="orb"><button class="photo" aria-label="Foto vollständig anzeigen" onclick="zoom()"><img alt="'+(c.photos[photo][0].startsWith('https:')?'Externes Referenzfoto – falls nicht verfügbar, Hinweis verwenden.':'Bestimmungsfoto '+(photo+1))+'" referrerpolicy="no-referrer" src="'+c.photos[photo][0]+'"></button><button class="circle zoom" aria-label="Vergrößern" onclick="zoom()">'+icon('zoom')+'</button></div><div class="strip">'+(c.photos.length>1?c.photos.map(([src],i)=>'<button aria-label="Foto '+(i+1)+'" class="'+(photo===i?'sel':'')+'" onclick="change('+i+')"><img src="'+src+'" alt=""></button>').join(''):'')+'<button onclick="zoom()">Ganzes Foto ↗</button></div>'
+ const count=c.photos.length,secondary=count>1?(photo===0?1:0):-1
+ const bubble=(i,role)=>{
+  const src=c.photos[i][0], [w,r]=photoDimensions(...(c.imageSizes?.[i]||[200,200]))
+  return '<div class="orb '+role+(w<170?' compact':'')+'" style="--native-width:'+w+'px;--photo-ratio:'+r+'"><button class="photo" aria-label="Foto '+(i+1)+' vollständig anzeigen" onclick="focusPhoto('+i+')"><img alt="'+(src.startsWith('https:')?'Externes Referenzfoto – falls nicht verfügbar, Hinweis verwenden.':'Bestimmungsfoto '+(i+1))+'" referrerpolicy="no-referrer" onload="fitOrb(this)" onerror="photoFailed(this)" src="'+src+'"></button><button class="circle zoom" aria-label="Foto '+(i+1)+' vergrößern" onclick="focusPhoto('+i+')">'+icon('zoom')+'</button></div>'
+ }
+ return '<div class="photo-stage'+(secondary>=0?' pair':'')+'">'+bubble(photo,'primary')+(secondary>=0?bubble(secondary,'secondary'):'')+'</div><div class="strip">'+(count>1?c.photos.map(([src],i)=>'<button aria-label="Foto '+(i+1)+' als Hauptbild" class="'+(photo===i?'sel':'')+'" onclick="change('+i+')"><img referrerpolicy="no-referrer" src="'+src+'" alt=""></button>').join(''):'')+'<button onclick="zoom()">Ganzes Foto ↗</button></div>'
 }
 function change(i){photo=i;if(!detail)q.photo=i;$('visual').innerHTML=visual(detail||q.c);if(dialog.open)zoom()}
-function zoom(){let c=detail||q.c;dialog.innerHTML='<div class="row"><span>Foto '+(photo+1)+' / '+c.photos.length+'</span><button onclick="dialog.close()">Schließen ×</button></div><img src="'+c.photos[photo][0]+'" alt="Vollbild">'+(c.photos.length>1?'<button onclick="change('+(photo+1)%c.photos.length+')">Weiteres Foto →</button>':'');if(!dialog.open)dialog.showModal()}
+function zoom(){let c=detail||q.c;dialog.innerHTML='<div class="row"><span>Foto '+(photo+1)+' / '+c.photos.length+'</span><button onclick="dialog.close()">Schließen ×</button></div><img src="'+c.photos[photo][0]+'" referrerpolicy="no-referrer" alt="Vollbild">'+(c.photos.length>1?'<button onclick="change('+(photo+1)%c.photos.length+')">Weiteres Foto →</button>':'');if(!dialog.open)dialog.showModal()}
 function render(){
  watchTree?.disconnect();clearInterval(rotateTimer)
  main.classList.remove("training")

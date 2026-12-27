@@ -86,6 +86,27 @@ h1,h2,.tile i{font-weight:300}h1 i,.tile i{font-style:normal}h1 i{font-weight:40
 article:has(.geography){align-items:start}
 @media(min-width:851px){article:has(.geography) .visual{position:sticky;top:15vh;margin-top:45px}}
 @media(max-width:570px){.lookup{gap:7px}.lookup select{width:100%}.geography{padding-left:12px}}
+</style><style id="adaptive-photos">
+/* Preserve the native pixel dimensions; portrait/landscape bubbles follow the photograph. */
+.photo-stage{display:flex;align-items:center;justify-content:center;isolation:isolate;width:100%;padding:20px 10px 24px;min-height:180px;box-sizing:border-box}
+.photo-stage .orb{flex:0 0 auto;width:min(var(--native-width,200px),87%,calc(54vh * var(--photo-ratio,1)),535px);aspect-ratio:var(--photo-ratio,1);margin:0;border-radius:49% 51% 56% 44% / 57% 43% 57% 43%;box-shadow:0 12px 44px var(--shadow)}
+.photo-stage .orb:before{inset:-6px;opacity:.5}
+.photo-stage .orb:after{display:none}
+.photo-stage.pair{padding-bottom:42px}
+.photo-stage.pair .primary{z-index:2;width:min(var(--native-width,200px),58%,calc(48vh * var(--photo-ratio,1)),390px)}
+.photo-stage.pair .secondary{z-index:3;width:min(var(--native-width,160px),43%,calc(41vh * var(--photo-ratio,1)),285px);margin-left:-12px;transform:translateY(25px);border:2px solid var(--paper);box-shadow:0 10px 38px var(--shadow)}
+.photo-stage .photo{position:relative;overflow:hidden;isolation:isolate}
+.photo-stage .photo img{border-radius:inherit;object-fit:cover;image-rendering:auto}
+.photo-stage .zoom{width:32px;height:32px;right:5%;bottom:5%;box-shadow:0 2px 8px #0005}
+.photo-stage .zoom svg{width:17px;height:17px}
+.photo-stage .orb.compact .zoom{width:24px;height:24px;right:1%;bottom:1%}
+.photo-stage .orb.compact .zoom svg{width:12px;height:12px}
+.photo-stage .orb.external-failed{min-width:100px;min-height:100px;background:var(--veil);border:1px dashed var(--line)}
+.photo-stage .orb.external-failed .photo img{object-fit:contain;font-size:12px;padding:12px;box-sizing:border-box}
+.photo-stage.pair .secondary:hover,.photo-stage.pair .secondary:focus-within{z-index:4}
+#modal img{width:auto;height:auto;max-width:min(85vw,100%);max-height:73vh;margin:0 auto;object-fit:contain}
+@media(max-width:850px){.photo-stage{padding:10px 5px 15px;min-height:130px}.photo-stage .orb{width:min(var(--native-width,200px),75%,calc(37vh * var(--photo-ratio,1)),365px)}.photo-stage.pair{padding-bottom:27px}.photo-stage.pair .primary{width:min(var(--native-width,200px),57%,calc(35vh * var(--photo-ratio,1)),285px)}.photo-stage.pair .secondary{width:min(var(--native-width,160px),43%,calc(29vh * var(--photo-ratio,1)),225px);margin-left:-8px;transform:translateY(16px)}}
+@media(prefers-reduced-motion:reduce){.photo-stage .orb:before{animation:none}}
 </style></head>
 <body><div class="art" aria-hidden="true"></div><svg id="decor" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div class="shell"><header><div class="brand">

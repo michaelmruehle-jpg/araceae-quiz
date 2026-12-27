@@ -6,11 +6,18 @@ const cards = [
     "hint": "Japan · Weißer, keuliger Kolbenanhang in einem dunklen Trichter.",
     "photos": [
       [
-        "images/0-0.jpg",
-        "Photo by and (c)2007 Derek Ramsey ( Ram-Man )",
-        "GFDL 1.2",
-        "https://commons.wikimedia.org/wiki/File:Japanese_Jack-in-the-Pulpit_Arisaema_sikokianum_2000px.jpg",
-        ""
+        "images/q9-ara-001-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/367551524",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/q9-ara-001-1.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/70188015",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
       ]
     ],
     "facts": [
@@ -40,7 +47,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85804-1"
-    }
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ],
+      [
+        1024,
+        683
+      ]
+    ]
   },
   {
     "id": "ara-002",
@@ -89,7 +106,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85599-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        444
+      ],
+      [
+        250,
+        334
+      ]
+    ]
   },
   {
     "id": "ara-003",
@@ -129,7 +156,13 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A328149-2"
-    }
+    },
+    "imageSizes": [
+      [
+        825,
+        1100
+      ]
+    ]
   },
   {
     "id": "ara-004",
@@ -177,7 +210,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/86985-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        377
+      ],
+      [
+        250,
+        315
+      ]
+    ]
   },
   {
     "id": "ara-005",
@@ -226,7 +269,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/84456-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        714
+      ],
+      [
+        120,
+        160
+      ]
+    ]
   },
   {
     "id": "ara-006",
@@ -280,7 +333,17 @@ const cards = [
         "https://gd.eppo.int/taxon/PIIST/datasheet",
         "EPPO · Verbreitung"
       ]
-    }
+    },
+    "imageSizes": [
+      [
+        640,
+        480
+      ],
+      [
+        250,
+        229
+      ]
+    ]
   },
   {
     "id": "ara-007",
@@ -328,7 +391,17 @@ const cards = [
         "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A87777-1/general-information",
         "Kew · Standort und Gestalt"
       ]
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        375
+      ],
+      [
+        250,
+        255
+      ]
+    ]
   },
   {
     "id": "ara-008",
@@ -366,7 +439,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A88023-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-009",
@@ -432,7 +511,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/89403-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        376
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-010",
@@ -480,7 +569,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2753-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        388
+      ],
+      [
+        1100,
+        825
+      ]
+    ]
   },
   {
     "id": "ara-011",
@@ -539,7 +638,21 @@ const cards = [
         "https://abelhinha.org/culturas/fruto-delicioso/",
         "Madeira · Anbau"
       ]
-    }
+    },
+    "imageSizes": [
+      [
+        960,
+        1091
+      ],
+      [
+        120,
+        165
+      ],
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-012",
@@ -583,7 +696,13 @@ const cards = [
         "Ufer & Sumpf"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30003632-2"
-    }
+    },
+    "imageSizes": [
+      [
+        960,
+        1439
+      ]
+    ]
   },
   {
     "id": "ara-013",
@@ -597,6 +716,13 @@ const cards = [
         "CC BY-SA 3.0",
         "https://commons.wikimedia.org/wiki/File:Anthurium_scherzerianum_2.jpg",
         "https://creativecommons.org/licenses/by-sa/3.0"
+      ],
+      [
+        "images/q9-ara-013-0.jpg",
+        "Sue Carnahan",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/205857568",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -624,7 +750,17 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/85334-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        167
+      ],
+      [
+        1024,
+        768
+      ]
+    ]
   },
   {
     "id": "ara-014",
@@ -677,7 +813,17 @@ const cards = [
         "Fels"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A329747-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        272
+      ],
+      [
+        250,
+        210
+      ]
+    ]
   },
   {
     "id": "ara-015",
@@ -728,7 +874,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A147962-2"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ],
+      [
+        250,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-016",
@@ -777,7 +933,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A60450477-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ],
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-017",
@@ -826,7 +992,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A87585-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        170
+      ],
+      [
+        120,
+        180
+      ]
+    ]
   },
   {
     "id": "ara-018",
@@ -872,7 +1048,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/89402-1"
-    }
+    },
+    "imageSizes": [
+      [
+        825,
+        1100
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-019",
@@ -881,11 +1067,18 @@ const cards = [
     "hint": "Winzige, körnig wirkende Schwimmpflanzen ohne Wurzeln.",
     "photos": [
       [
-        "images/18-0.jpg",
-        "Christian Fischer",
-        "CC BY-SA 3.0",
-        "https://commons.wikimedia.org/wiki/File:WolffiaArrhiza2.jpg",
-        "https://creativecommons.org/licenses/by-sa/3.0"
+        "images/q9-ara-019-0.jpg",
+        "Grzegorz Grzejszczak",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/38824930",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "images/q9-ara-019-1.jpg",
+        "Grzegorz Grzejszczak",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/38824930",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
       ]
     ],
     "facts": [
@@ -916,7 +1109,18 @@ const cards = [
         "Frei schwimmend"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331309-2"
-    }
+    },
+    "exemplar": "Wolffia arrhiza",
+    "imageSizes": [
+      [
+        1024,
+        768
+      ],
+      [
+        800,
+        600
+      ]
+    ]
   },
   {
     "id": "ara-020",
@@ -956,7 +1160,13 @@ const cards = [
         "Frei schwimmend"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A23871-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        345
+      ]
+    ]
   },
   {
     "id": "ara-021",
@@ -998,7 +1208,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/84549-1",
       "cultivation": "Weltweit als Zimmerpflanze, häufig als Hybride oder Sorte."
-    }
+    },
+    "imageSizes": [
+      [
+        960,
+        640
+      ]
+    ]
   },
   {
     "id": "ara-022",
@@ -1043,7 +1259,17 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/87080-1"
-    }
+    },
+    "imageSizes": [
+      [
+        330,
+        220
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-023",
@@ -1083,7 +1309,13 @@ const cards = [
         "Kriechend"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A87418-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-024",
@@ -1095,17 +1327,17 @@ const cards = [
     "aliases": [],
     "photos": [
       [
+        "images/q9-ara-024-0.jpg",
+        "avocat",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/141134266",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
         "images/ara-024-0.jpg",
         "Vinayaraj",
         "CC BY-SA 3.0",
         "https://commons.wikimedia.org/wiki/File:Pothos_scandens_01.JPG",
-        "https://creativecommons.org/licenses/by-sa/3.0"
-      ],
-      [
-        "images/ara-024-1.jpg",
-        "Vinayaraj",
-        "CC BY-SA 3.0",
-        "https://commons.wikimedia.org/wiki/File:Pothos_scandens_02.JPG",
         "https://creativecommons.org/licenses/by-sa/3.0"
       ]
     ],
@@ -1130,7 +1362,17 @@ const cards = [
         "Fels"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A88366-1"
-    }
+    },
+    "imageSizes": [
+      [
+        1024,
+        683
+      ],
+      [
+        1042,
+        1100
+      ]
+    ]
   },
   {
     "id": "ara-025",
@@ -1173,7 +1415,13 @@ const cards = [
         "Frei schwimmend"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A526223-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        166
+      ]
+    ]
   },
   {
     "id": "ara-026",
@@ -1187,18 +1435,18 @@ const cards = [
     "aliases": [],
     "photos": [
       [
-        "images/ara-026-2.jpg",
-        "Photo (c)2007 Derek Ramsey ( Ram-Man )",
-        "CC BY-SA 2.5",
-        "https://commons.wikimedia.org/wiki/File:Cuckoo_Pint_Arum_italicum_Leaves_2000px.jpg",
-        "https://creativecommons.org/licenses/by-sa/2.5"
-      ],
-      [
         "images/ara-026-0.jpg",
         "Consultaplantas",
         "CC BY-SA 4.0",
         "https://commons.wikimedia.org/wiki/File:Flor_de_Arum_italicum.jpg",
         "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-026-2.jpg",
+        "Photo (c)2007 Derek Ramsey ( Ram-Man )",
+        "CC BY-SA 2.5",
+        "https://commons.wikimedia.org/wiki/File:Cuckoo_Pint_Arum_italicum_Leaves_2000px.jpg",
+        "https://creativecommons.org/licenses/by-sa/2.5"
       ]
     ],
     "facts": [
@@ -1221,7 +1469,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A86047-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        417
+      ],
+      [
+        120,
+        180
+      ]
+    ]
   },
   {
     "id": "ara-027",
@@ -1239,11 +1497,18 @@ const cards = [
     ],
     "photos": [
       [
-        "images/ara-027-6.jpg",
-        "Abrimaal at Polish Wikipedia",
-        "CC BY 3.0",
-        "https://commons.wikimedia.org/wiki/File:Typhonium_venosum-close_up.jpg",
-        "https://creativecommons.org/licenses/by/3.0"
+        "images/q9-ara-027-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/121851269",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/q9-ara-027-1.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/121851269",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
       ],
       [
         "images/ara-027-4.jpg",
@@ -1258,13 +1523,6 @@ const cards = [
         "CC BY-SA 4.0",
         "https://commons.wikimedia.org/wiki/File:Sauromatum_venosum_kz02.jpg",
         "https://creativecommons.org/licenses/by-sa/4.0"
-      ],
-      [
-        "images/ara-027-1.jpg",
-        "Amada44",
-        "CC BY 3.0",
-        "https://commons.wikimedia.org/wiki/File:Typhonium_venosum_001.jpg",
-        "https://creativecommons.org/licenses/by/3.0"
       ]
     ],
     "facts": [
@@ -1296,7 +1554,25 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A88690-1"
-    }
+    },
+    "imageSizes": [
+      [
+        1024,
+        768
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        120,
+        181
+      ],
+      [
+        120,
+        160
+      ]
+    ]
   },
   {
     "id": "ara-028",
@@ -1346,7 +1622,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/77513064-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-029",
@@ -1362,18 +1648,18 @@ const cards = [
     "aliases": [],
     "photos": [
       [
-        "images/ara-029-3.jpg",
-        "Meneerke bloem",
-        "CC BY-SA 4.0",
-        "https://commons.wikimedia.org/wiki/File:Arisarum_proboscideum_02_detail.jpg",
-        "https://creativecommons.org/licenses/by-sa/4.0"
+        "images/q9-ara-029-0.jpg",
+        "Rafael Medina",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/1699803",
+        "https://creativecommons.org/licenses/by/4.0/"
       ],
       [
-        "images/ara-029-4.jpg",
-        "Meneerke bloem",
-        "CC BY-SA 4.0",
-        "https://commons.wikimedia.org/wiki/File:Arisarum_proboscideum_spathe_2021.JPG",
-        "https://creativecommons.org/licenses/by-sa/4.0"
+        "images/q9-ara-029-1.jpg",
+        "Alice Shanks",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/246067409",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -1396,7 +1682,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85894-1"
-    }
+    },
+    "imageSizes": [
+      [
+        1024,
+        768
+      ],
+      [
+        768,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-030",
@@ -1442,7 +1738,13 @@ const cards = [
         "Kriechend"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A86508-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-031",
@@ -1506,7 +1808,17 @@ const cards = [
         "https://genebanks.cgiar.org/resources/crops/taro/",
         "CGIAR · Taro"
       ]
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ],
+      [
+        250,
+        140
+      ]
+    ]
   },
   {
     "id": "ara-032",
@@ -1547,7 +1859,13 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/77513002-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-033",
@@ -1597,7 +1915,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1149384-2"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        348
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-034",
@@ -1639,7 +1967,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/87014-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        889
+      ]
+    ]
   },
   {
     "id": "ara-035",
@@ -1688,7 +2022,17 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/87464-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ],
+      [
+        250,
+        250
+      ]
+    ]
   },
   {
     "id": "ara-036",
@@ -1737,7 +2081,17 @@ const cards = [
         "https://powo.science.kew.org/taxon/15185-2/general-information",
         "Kew · Standort und Gestalt"
       ]
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        200
+      ],
+      [
+        330,
+        220
+      ]
+    ]
   },
   {
     "id": "ara-037",
@@ -1779,7 +2133,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/85473-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        330
+      ]
+    ]
   },
   {
     "id": "ara-038",
@@ -1834,7 +2194,21 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A86067-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ],
+      [
+        250,
+        187
+      ],
+      [
+        250,
+        219
+      ]
+    ]
   },
   {
     "id": "ara-039",
@@ -1873,7 +2247,13 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85782-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        336
+      ]
+    ]
   },
   {
     "id": "ara-040",
@@ -1921,7 +2301,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A972483-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        375
+      ],
+      [
+        250,
+        170
+      ]
+    ]
   },
   {
     "id": "ara-041",
@@ -1936,18 +2326,18 @@ const cards = [
     "aliases": [],
     "photos": [
       [
+        "images/q9-ara-041-0.jpg",
+        "Alex Abair",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/72980272",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
         "images/ara-041-0.jpg",
         "Turner Brockman",
         "CC BY-SA 4.0",
         "https://commons.wikimedia.org/wiki/File:Arisaema_dracontium_-_Turner_Brockman_-_752922361.jpeg",
         "https://creativecommons.org/licenses/by-sa/4.0"
-      ],
-      [
-        "images/ara-041-1.jpg",
-        "Alex Abair",
-        "CC BY 4.0",
-        "https://commons.wikimedia.org/wiki/File:Arisaema_dracontium_262162512.jpg",
-        "https://creativecommons.org/licenses/by/4.0"
       ]
     ],
     "facts": [
@@ -1970,7 +2360,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/85629-1"
-    }
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ],
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-042",
@@ -2010,7 +2410,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/85988-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        359
+      ]
+    ]
   },
   {
     "id": "ara-043",
@@ -2050,7 +2456,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/85609-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-044",
@@ -2064,18 +2476,18 @@ const cards = [
     "aliases": [],
     "photos": [
       [
-        "images/ara-044-0.jpg",
-        "Sten Porse",
-        "CC BY-SA 3.0",
-        "https://commons.wikimedia.org/wiki/File:Arisaema-flavum-flower.jpg",
-        "https://creativecommons.org/licenses/by-sa/3.0"
+        "images/q9-ara-044-0.jpg",
+        "Sagnik Dutta Roy",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/301574297",
+        "https://creativecommons.org/licenses/by/4.0/"
       ],
       [
-        "images/ara-044-1.jpg",
-        "sunoochi",
-        "CC BY 2.0",
-        "https://commons.wikimedia.org/wiki/File:Arisaema_flavum_%28Forssk.%29_Schott%2C_Prodr._Syst._Aroid._40_%281860%29_%2850064945376%29.jpg",
-        "https://creativecommons.org/licenses/by/2.0"
+        "images/q9-ara-044-1.jpg",
+        "Sagnik Dutta Roy",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/301579995",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -2099,7 +2511,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/85646-1"
-    }
+    },
+    "imageSizes": [
+      [
+        771,
+        1024
+      ],
+      [
+        771,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-045",
@@ -2117,18 +2539,18 @@ const cards = [
     ],
     "photos": [
       [
-        "images/ara-045-0.jpg",
-        "J A Forbes",
-        "CC BY-SA 4.0",
-        "https://commons.wikimedia.org/wiki/File:Amorphophallus_Paeoniifolius_g.jpg",
-        "https://creativecommons.org/licenses/by-sa/4.0"
+        "images/q9-ara-045-0.jpg",
+        "Jay Paroline",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/371152090",
+        "https://creativecommons.org/licenses/by/4.0/"
       ],
       [
-        "images/ara-045-1.jpg",
-        "J A Forbes",
-        "CC BY-SA 4.0",
-        "https://commons.wikimedia.org/wiki/File:Amorphophallus_Paeoniifolius_f.jpg",
-        "https://creativecommons.org/licenses/by-sa/4.0"
+        "images/q9-ara-045-1.jpg",
+        "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/79239027",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -2153,7 +2575,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/60444138-2"
-    }
+    },
+    "imageSizes": [
+      [
+        1024,
+        768
+      ],
+      [
+        683,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-046",
@@ -2193,7 +2625,13 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/84153-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        394
+      ]
+    ]
   },
   {
     "id": "ara-047",
@@ -2236,7 +2674,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/77513284-1",
       "cultivation": "Viele Kulturformen mit stark variierenden Blattmustern."
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-048",
@@ -2277,7 +2721,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/89152-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        217
+      ]
+    ]
   },
   {
     "id": "ara-049",
@@ -2318,7 +2768,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/86826-1",
       "cultivation": "Traditioneller Anbau in Pazifikregionen; Herkunft nicht aus dem Anbaugebiet ableiten."
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-050",
@@ -2357,7 +2813,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/163921-2"
-    }
+    },
+    "imageSizes": [
+      [
+        427,
+        640
+      ]
+    ]
   },
   {
     "id": "ara-051",
@@ -2373,13 +2835,6 @@ const cards = [
         "Theoperatingsystem",
         "CC BY-SA 4.0",
         "https://commons.wikimedia.org/wiki/File:Rhaphidophora_tetrasperma.jpg",
-        "https://creativecommons.org/licenses/by-sa/4.0"
-      ],
-      [
-        "images/ara-051-1.jpg",
-        "Theoperatingsystem ,",
-        "CC BY-SA 4.0",
-        "https://commons.wikimedia.org/wiki/File:Young_Rhaphidophora_tetrasperma.jpg",
         "https://creativecommons.org/licenses/by-sa/4.0"
       ]
     ],
@@ -2403,7 +2858,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/88594-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        750
+      ]
+    ]
   },
   {
     "id": "ara-052",
@@ -2452,7 +2913,17 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/88905-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        750
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-053",
@@ -2491,7 +2962,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/84713-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-054",
@@ -2537,7 +3014,17 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/84849-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        375
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-055",
@@ -2555,18 +3042,18 @@ const cards = [
     ],
     "photos": [
       [
-        "images/ara-055-0.jpg",
-        "VSA.bing",
-        "Public domain",
-        "https://commons.wikimedia.org/wiki/File:Tree1.JPG",
-        ""
+        "images/q9-ara-055-0.jpg",
+        "Rafael Silva",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/333060160",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
       ],
       [
-        "images/ara-055-1.jpg",
-        "VSA.bing",
-        "Public domain",
-        "https://commons.wikimedia.org/wiki/File:Leaf1.JPG",
-        ""
+        "images/q9-ara-055-1.jpg",
+        "B. Phalan",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/63017807",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -2589,7 +3076,17 @@ const cards = [
         "Luftwurzeln"
       ],
       "source": "https://powo.science.kew.org/taxon/77306988-1"
-    }
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ],
+      [
+        768,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-056",
@@ -2629,7 +3126,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/86260-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        362
+      ]
+    ]
   },
   {
     "id": "ara-057",
@@ -2675,7 +3178,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/84274-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-058",
@@ -2724,7 +3237,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/87091-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        376
+      ],
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-059",
@@ -2764,7 +3287,13 @@ const cards = [
         "Gewässer"
       ],
       "source": "https://powo.science.kew.org/taxon/87608-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-060",
@@ -2804,7 +3333,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/87071-1"
-    }
+    },
+    "imageSizes": [
+      [
+        428,
+        572
+      ]
+    ]
   },
   {
     "id": "ara-061",
@@ -2843,7 +3378,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/15594-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        179
+      ]
+    ]
   },
   {
     "id": "ara-062",
@@ -2891,7 +3432,17 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2942-1"
     },
-    "exemplar": "Typhonium blumei"
+    "exemplar": "Typhonium blumei",
+    "imageSizes": [
+      [
+        500,
+        677
+      ],
+      [
+        500,
+        562
+      ]
+    ]
   },
   {
     "id": "ara-063",
@@ -2934,7 +3485,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2671-1"
     },
-    "exemplar": "Aglaonema commutatum"
+    "exemplar": "Aglaonema commutatum",
+    "imageSizes": [
+      [
+        640,
+        480
+      ]
+    ]
   },
   {
     "id": "ara-064",
@@ -2976,7 +3533,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30002878-2"
     },
-    "exemplar": "Dieffenbachia oerstedii"
+    "exemplar": "Dieffenbachia oerstedii",
+    "imageSizes": [
+      [
+        500,
+        717
+      ]
+    ]
   },
   {
     "id": "ara-065",
@@ -3020,7 +3583,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2697-1"
     },
-    "exemplar": "Anubias barteri var. nana"
+    "exemplar": "Anubias barteri var. nana",
+    "imageSizes": [
+      [
+        500,
+        452
+      ]
+    ]
   },
   {
     "id": "ara-066",
@@ -3059,7 +3628,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30057762-2"
     },
-    "exemplar": "Homalomena rubescens (Kulturexemplar)"
+    "exemplar": "Homalomena rubescens (Kulturexemplar)",
+    "imageSizes": [
+      [
+        250,
+        444
+      ]
+    ]
   },
   {
     "id": "ara-067",
@@ -3100,7 +3675,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2729-1"
     },
-    "exemplar": "Bucephalandra sp. (vermutlich B. diabolica)"
+    "exemplar": "Bucephalandra sp. (vermutlich B. diabolica)",
+    "imageSizes": [
+      [
+        500,
+        336
+      ]
+    ]
   },
   {
     "id": "ara-068",
@@ -3140,7 +3721,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2827-1"
     },
-    "exemplar": "Lagenandra toxicaria"
+    "exemplar": "Lagenandra toxicaria",
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-069",
@@ -3181,7 +3768,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2947-1"
     },
-    "exemplar": "Xanthosoma sp. (als X. roseum dokumentiert)"
+    "exemplar": "Xanthosoma sp. (als X. roseum dokumentiert)",
+    "imageSizes": [
+      [
+        350,
+        263
+      ]
+    ]
   },
   {
     "id": "ara-070",
@@ -3221,7 +3814,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2943-1"
     },
-    "exemplar": "Typhonodorum lindleyanum"
+    "exemplar": "Typhonodorum lindleyanum",
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-071",
@@ -3262,7 +3861,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2946-1"
     },
-    "exemplar": "Urospatha sagittifolia"
+    "exemplar": "Urospatha sagittifolia",
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-072",
@@ -3302,7 +3907,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2754-1"
     },
-    "exemplar": "Culcasia mannii"
+    "exemplar": "Culcasia mannii",
+    "imageSizes": [
+      [
+        500,
+        353
+      ]
+    ]
   },
   {
     "id": "ara-073",
@@ -3342,7 +3953,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2855-1"
     },
-    "exemplar": "Nephthytis swainei"
+    "exemplar": "Nephthytis swainei",
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-074",
@@ -3382,7 +3999,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30109165-2"
     },
-    "exemplar": "Schismatoglottis plurivenia"
+    "exemplar": "Schismatoglottis plurivenia",
+    "imageSizes": [
+      [
+        250,
+        444
+      ]
+    ]
   },
   {
     "id": "ara-075",
@@ -3429,7 +4052,17 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2704-1"
     },
-    "exemplar": "Ariopsis peltata"
+    "exemplar": "Ariopsis peltata",
+    "imageSizes": [
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-076",
@@ -3477,7 +4110,17 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2890-1"
     },
-    "exemplar": "Remusatia vivipara"
+    "exemplar": "Remusatia vivipara",
+    "imageSizes": [
+      [
+        500,
+        796
+      ],
+      [
+        500,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-077",
@@ -3517,7 +4160,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/327443-2"
     },
-    "exemplar": "Gorgonidium vermicidum"
+    "exemplar": "Gorgonidium vermicidum",
+    "imageSizes": [
+      [
+        250,
+        141
+      ]
+    ]
   },
   {
     "id": "ara-078",
@@ -3557,7 +4206,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2931-1"
     },
-    "exemplar": "Taccarum weddellianum"
+    "exemplar": "Taccarum weddellianum",
+    "imageSizes": [
+      [
+        250,
+        250
+      ]
+    ]
   },
   {
     "id": "ara-079",
@@ -3598,7 +4253,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A327449-2/general-information"
     },
-    "exemplar": "Spathantheum orbignyanum"
+    "exemplar": "Spathantheum orbignyanum",
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-080",
@@ -3638,7 +4299,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2841-1"
     },
-    "exemplar": "Mangonia tweedieana"
+    "exemplar": "Mangonia tweedieana",
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-081",
@@ -3678,7 +4345,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2910-1"
     },
-    "exemplar": "Spathicarpa hastifolia"
+    "exemplar": "Spathicarpa hastifolia",
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-082",
@@ -3718,7 +4391,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2928-1"
     },
-    "exemplar": "Synandrospadix vermitoxicus"
+    "exemplar": "Synandrospadix vermitoxicus",
+    "imageSizes": [
+      [
+        500,
+        711
+      ]
+    ]
   },
   {
     "id": "ara-083",
@@ -3765,7 +4444,17 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30017149-2"
     },
-    "exemplar": "Dracontium gigas und D. spruceanum"
+    "exemplar": "Dracontium gigas und D. spruceanum",
+    "imageSizes": [
+      [
+        500,
+        667
+      ],
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-084",
@@ -3806,7 +4495,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2689-1"
     },
-    "exemplar": "Anaphyllum wightii"
+    "exemplar": "Anaphyllum wightii",
+    "imageSizes": [
+      [
+        250,
+        393
+      ]
+    ]
   },
   {
     "id": "ara-085",
@@ -3846,7 +4541,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30013024-2"
     },
-    "exemplar": "Stenospermation popayanense (als var. wallisii dokumentiert)"
+    "exemplar": "Stenospermation popayanense (als var. wallisii dokumentiert)",
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-086",
@@ -3886,7 +4587,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/30020932-2"
     },
-    "exemplar": "Rhodospatha moritziana"
+    "exemplar": "Rhodospatha moritziana",
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-087",
@@ -3926,7 +4633,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2673-1"
     },
-    "exemplar": "Alloschemone occidentalis"
+    "exemplar": "Alloschemone occidentalis",
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-088",
@@ -3966,7 +4679,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/289057-2"
     },
-    "exemplar": "Wolffiella lingulata"
+    "exemplar": "Wolffiella lingulata",
+    "imageSizes": [
+      [
+        250,
+        250
+      ]
+    ]
   },
   {
     "id": "ara-089",
@@ -4006,7 +4725,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2736-1"
     },
-    "exemplar": "Callopsis volkensii"
+    "exemplar": "Callopsis volkensii",
+    "imageSizes": [
+      [
+        250,
+        259
+      ]
+    ]
   },
   {
     "id": "ara-090",
@@ -4050,7 +4775,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/60453607-2"
     },
-    "exemplar": "Stylochiton bogneri"
+    "exemplar": "Stylochiton bogneri",
+    "imageSizes": [
+      [
+        500,
+        617
+      ]
+    ]
   },
   {
     "id": "ara-091",
@@ -4091,7 +4822,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/2717-1"
     },
-    "exemplar": "Arophyton rhizomatosum"
+    "exemplar": "Arophyton rhizomatosum",
+    "imageSizes": [
+      [
+        500,
+        750
+      ]
+    ]
   },
   {
     "id": "ara-092",
@@ -4133,7 +4870,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2833-1"
     },
-    "exemplar": "Leucocasia gigantea"
+    "exemplar": "Leucocasia gigantea",
+    "imageSizes": [
+      [
+        500,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-093",
@@ -4173,7 +4916,13 @@ const cards = [
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A2746-1/general-information"
     },
-    "exemplar": "Colletogyne perrieri"
+    "exemplar": "Colletogyne perrieri",
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-094",
@@ -4212,7 +4961,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/85496-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-095",
@@ -4251,7 +5006,13 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/15285-2"
-    }
+    },
+    "imageSizes": [
+      [
+        960,
+        767
+      ]
+    ]
   },
   {
     "id": "ara-096",
@@ -4290,7 +5051,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A15212-2"
-    }
+    },
+    "imageSizes": [
+      [
+        960,
+        720
+      ]
+    ]
   },
   {
     "id": "ara-097",
@@ -4329,7 +5096,13 @@ const cards = [
         "Aufsitzer"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85194-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-098",
@@ -4368,7 +5141,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/314474-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-099",
@@ -4406,7 +5185,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319899-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ]
+    ]
   },
   {
     "id": "ara-100",
@@ -4445,7 +5230,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/982462-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-101",
@@ -4486,7 +5277,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/87792-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-102",
@@ -4525,7 +5322,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321430-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-103",
@@ -4564,7 +5367,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/163959-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-104",
@@ -4602,7 +5411,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/315164-2"
-    }
+    },
+    "imageSizes": [
+      [
+        825,
+        1100
+      ]
+    ]
   },
   {
     "id": "ara-105",
@@ -4655,7 +5470,21 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1006568-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        250
+      ],
+      [
+        250,
+        141
+      ],
+      [
+        250,
+        141
+      ]
+    ]
   },
   {
     "id": "ara-106",
@@ -4700,7 +5529,17 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84208-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ],
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-107",
@@ -4739,7 +5578,13 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84248-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        333
+      ]
+    ]
   },
   {
     "id": "ara-108",
@@ -4779,7 +5624,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85841-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        376
+      ]
+    ]
   },
   {
     "id": "ara-109",
@@ -4835,7 +5686,21 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/1107169-2"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        412
+      ],
+      [
+        250,
+        187
+      ],
+      [
+        370,
+        347
+      ]
+    ]
   },
   {
     "id": "ara-110",
@@ -4882,7 +5747,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/85815-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ],
+      [
+        500,
+        422
+      ]
+    ]
   },
   {
     "id": "ara-111",
@@ -4921,7 +5796,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85641-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        750
+      ]
+    ]
   },
   {
     "id": "ara-112",
@@ -4961,7 +5842,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/85839-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        250
+      ]
+    ]
   },
   {
     "id": "ara-113",
@@ -4973,11 +5860,11 @@ const cards = [
     "aliases": [],
     "photos": [
       [
-        "images/ara-113-0.jpg",
-        "scott.zona",
-        "CC BY 2.0",
-        "https://commons.wikimedia.org/wiki/File:Amorphophallus_bulbifer_%28scott.zona%29_001.jpg",
-        "https://creativecommons.org/licenses/by/2.0"
+        "images/q9-ara-113-0.jpg",
+        "Subhadra Devi",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/78675293",
+        "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
     "facts": [
@@ -5000,7 +5887,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84310-1"
-    }
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-114",
@@ -5040,7 +5933,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A979834-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        335
+      ]
+    ]
   },
   {
     "id": "ara-115",
@@ -5087,7 +5986,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84363-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        409
+      ],
+      [
+        250,
+        157
+      ]
+    ]
   },
   {
     "id": "ara-116",
@@ -5127,7 +6036,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/86113-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-117",
@@ -5176,7 +6091,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85975-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        194
+      ],
+      [
+        250,
+        197
+      ]
+    ]
   },
   {
     "id": "ara-118",
@@ -5226,7 +6151,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A86101-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        187
+      ],
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-119",
@@ -5265,7 +6200,13 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1016895-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        167
+      ]
+    ]
   },
   {
     "id": "ara-120",
@@ -5318,7 +6259,21 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/87046-1"
-    }
+    },
+    "imageSizes": [
+      [
+        250,
+        444
+      ],
+      [
+        250,
+        141
+      ],
+      [
+        120,
+        213
+      ]
+    ]
   },
   {
     "id": "ara-121",
@@ -5365,7 +6320,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85736-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ],
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-122",
@@ -5410,7 +6375,13 @@ const cards = [
         "Blattfoto in Abb. 1 der Fachpublikation"
       ]
     },
-    "guided": true
+    "guided": true,
+    "imageSizes": [
+      [
+        500,
+        694
+      ]
+    ]
   },
   {
     "id": "ara-123",
@@ -5450,7 +6421,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A972136-1"
-    }
+    },
+    "imageSizes": [
+      [
+        421,
+        607
+      ]
+    ]
   },
   {
     "id": "ara-124",
@@ -5496,7 +6473,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A969029-1"
-    }
+    },
+    "imageSizes": [
+      [
+        364,
+        500
+      ],
+      [
+        500,
+        739
+      ]
+    ]
   },
   {
     "id": "ara-125",
@@ -5543,7 +6530,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85565-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ],
+      [
+        500,
+        700
+      ]
+    ]
   },
   {
     "id": "ara-126",
@@ -5590,7 +6587,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85603-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ],
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-127",
@@ -5637,7 +6644,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85614-1"
-    }
+    },
+    "imageSizes": [
+      [
+        375,
+        500
+      ],
+      [
+        500,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-128",
@@ -5684,7 +6701,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85657-1"
-    }
+    },
+    "imageSizes": [
+      [
+        333,
+        500
+      ],
+      [
+        333,
+        500
+      ]
+    ]
   },
   {
     "id": "ara-129",
@@ -5732,7 +6759,13 @@ const cards = [
         "Externes Referenzfoto"
       ]
     },
-    "guided": true
+    "guided": true,
+    "imageSizes": [
+      [
+        200,
+        200
+      ]
+    ]
   },
   {
     "id": "ara-130",
@@ -5772,7 +6805,13 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85854-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-131",
@@ -5821,7 +6860,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85902-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        375
+      ],
+      [
+        500,
+        667
+      ]
+    ]
   },
   {
     "id": "ara-132",
@@ -5869,7 +6918,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A60427973-2"
-    }
+    },
+    "imageSizes": [
+      [
+        473,
+        750
+      ],
+      [
+        500,
+        737
+      ]
+    ]
   },
   {
     "id": "ara-133",
@@ -5918,7 +6977,17 @@ const cards = [
         "Saisonal"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77104738-1"
-    }
+    },
+    "imageSizes": [
+      [
+        375,
+        500
+      ],
+      [
+        500,
+        375
+      ]
+    ]
   },
   {
     "id": "ara-134",
@@ -5937,10 +7006,10 @@ const cards = [
         "https://creativecommons.org/licenses/by-sa/3.0/"
       ],
       [
-        "images/ara-134-1.jpg",
+        "images/q9-ara-134-0.jpg",
         "Wang.QG",
         "CC BY 4.0",
-        "https://www.inaturalist.org/observations/218646051",
+        "https://www.inaturalist.org/observations/143280001",
         "https://creativecommons.org/licenses/by/4.0/"
       ]
     ],
@@ -5964,7 +7033,17 @@ const cards = [
         "Knolle"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A88082-1"
-    }
+    },
+    "imageSizes": [
+      [
+        500,
+        375
+      ],
+      [
+        1024,
+        683
+      ]
+    ]
   },
   {
     "id": "ara-135",
@@ -5976,18 +7055,18 @@ const cards = [
     "aliases": [],
     "photos": [
       [
-        "images/ara-135-0.jpg",
-        "iNaturalist · dokumentierte Beobachtung",
-        "CC0 1.0",
-        "https://www.inaturalist.org/observations/240119085",
-        "https://creativecommons.org/publicdomain/zero/1.0/"
-      ],
-      [
-        "images/ara-135-1.jpg",
+        "images/q9-ara-135-0.jpg",
         "ethanmdavidson",
         "CC BY-SA 4.0",
         "https://www.inaturalist.org/observations/366343989",
         "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "images/q9-ara-135-1.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/240119085",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
       ]
     ],
     "facts": [
@@ -6011,7 +7090,17 @@ const cards = [
         "Rhizom"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A89425-1"
-    }
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ],
+      [
+        684,
+        1024
+      ]
+    ]
   },
   {
     "id": "ara-136",
@@ -6030,11 +7119,11 @@ const cards = [
         "https://creativecommons.org/licenses/by-sa/4.0/"
       ],
       [
-        "images/ara-136-1.jpg",
-        "Rillke",
-        "CC BY-SA 3.0",
-        "https://commons.wikimedia.org/wiki/File:Amorphophallus_muelleri_01.jpg",
-        "https://creativecommons.org/licenses/by-sa/3.0"
+        "images/q9-ara-136-0.jpg",
+        "Stefano Menchetti",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/250433589",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
       ]
     ],
     "facts": [
@@ -6058,6 +7147,16 @@ const cards = [
         "Waldboden"
       ],
       "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84409-1"
-    }
+    },
+    "imageSizes": [
+      [
+        375,
+        500
+      ],
+      [
+        768,
+        1024
+      ]
+    ]
   }
 ];
