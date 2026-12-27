@@ -310,6 +310,14 @@ const cards = [
         "quellen": [
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC7750722/"
         ]
+      },
+      {
+        "titel": "Wenn der Wassersalat ein Gewässer erobert",
+        "text": "In warmen Regionen kann der Wassersalat durch schnelle vegetative Vermehrung dichte Teppiche bilden. Sie schirmen Licht ab, verändern die Sauerstoffverhältnisse im Wasser und können einheimische Wasserpflanzen verdrängen. Dieselbe Eigenschaft, die ihn als Zierpflanze attraktiv macht, wird außerhalb geeigneter Lebensräume zum ökologischen Problem.",
+        "geltung": "Art",
+        "quellen": [
+          "https://gd.eppo.int/taxon/PIIST/datasheet"
+        ]
       }
     ],
     "pages": "296–298",
@@ -1086,7 +1094,17 @@ const cards = [
         "titel": "Was fehlt diesen winzigen Schwimmpflanzen?",
         "text": "Wolffia kommt ganz ohne Wurzeln aus. Aus einer kleinen Tasche am Körper wächst die nächste Tochterpflanze.",
         "geltung": "Gattung",
-        "quellen": []
+        "quellen": [
+          "https://powo.science.kew.org/taxon/331309-2/general-information"
+        ]
+      },
+      {
+        "titel": "Die winzige Pflanze auf dem Speiseplan",
+        "text": "Die wurzellosen Wolffia-Arten gehören zu den kleinsten Blütenpflanzen der Welt. Wolffia globosa wird in Südostasien traditionell als Nahrung genutzt, in Thailand etwa als Khai Nam („Wassereier“). Ihr Proteinanteil und die schnelle Vermehrung machen kultivierte Wasserlinsen auch für neue Nahrungsquellen interessant.",
+        "geltung": "Gattung · Artbeispiel",
+        "quellen": [
+          "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2021.6938"
+        ]
       }
     ],
     "pages": "–",
@@ -1786,10 +1804,12 @@ const cards = [
         ]
       },
       {
-        "titel": "Taro und Antiquorum",
-        "text": "Colocasia antiquorum ist bei Kew ein Synonym von Colocasia esculenta. Die Namen können in der gärtnerischen Literatur unterschiedlich verwendet werden; hier bezeichnet die Karte dieselbe akzeptierte Art, sodass beide Namen als Lösung gelten.",
-        "geltung": "Art · Taxonomie",
+        "titel": "Taro – vom Grundnahrungsmittel zur invasiven Pflanze",
+        "text": "Taro gehört in vielen tropischen Regionen zu den wichtigsten stärkehaltigen Kulturpflanzen. Seine kräftigen Sprosse und die vegetative Vermehrung bringen aber auch ein ökologisches Risiko mit sich: In Florida verdrängt verwilderter Taro an Gewässerrändern einheimische Arten. Colocasia antiquorum ist bei Kew ein Synonym derselben Art.",
+        "geltung": "Art",
         "quellen": [
+          "https://genebanks.cgiar.org/resources/crops/taro/",
+          "https://plant-directory.ifas.ufl.edu/plant-directory/colocasia-esculenta/",
           "https://powo.science.kew.org/taxon/1170772-2"
         ]
       }
@@ -1955,6 +1975,14 @@ const cards = [
         "geltung": "Art",
         "quellen": [
           "https://pubmed.ncbi.nlm.nih.gov/27345283/"
+        ]
+      },
+      {
+        "titel": "Aus dem Wohnzimmer in den Wald",
+        "text": "Entkommt die Efeutute in warmen, feuchten Regionen aus der Kultur, können ihre langen, kletternden Triebe den Boden bedecken und Bäume bis in die Krone überwachsen. Die leichte vegetative Vermehrbarkeit, die bei Zimmerpflanzen beliebt ist, fördert zugleich ihre Ausbreitung in der Natur.",
+        "geltung": "Art",
+        "quellen": [
+          "https://assessment.ifas.ufl.edu/assessments/epipremnum-aureum/"
         ]
       }
     ],
@@ -7156,6 +7184,848 @@ const cards = [
       [
         768,
         1024
+      ]
+    ]
+  },
+  {
+    "id": "ara-137",
+    "name": "Alocasia macrorrhizos",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Riesige pfeilartige, aufrecht gehaltene Blätter an kräftigen Stielen. Der Stamm kann mit dem Alter sehr hoch werden.",
+    "de": [
+      "Riesenblättriges Pfeilblatt",
+      "Riesenpfeilblatt"
+    ],
+    "aliases": [
+      "Alocasia macrorrhiza"
+    ],
+    "photos": [
+      [
+        "images/ara-137-0.jpg",
+        "Thor-Rune Hansen",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/144505890",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "images/ara-137-1.jpg",
+        "Daderot",
+        "Public domain",
+        "https://commons.wikimedia.org/wiki/File:Alocasia_macrorrhiza_-_Val_Rahmeh_-_DSC04449.JPG",
+        ""
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Riesen-Taro mit Geschichte",
+        "text": "Auf einigen Pazifikinseln ist der verdickte Spross eine traditionelle Stärkenahrung. Die Pflanze kann mehrere Meter hoch werden – anders als beim verbreiteten Taro (Colocasia esculenta) sind die Blattspreiten häufig aufrechter. Essbare Zubereitungen sind traditionell aufwendig, da rohe Pflanzenteile reizende Inhaltsstoffe besitzen.",
+        "geltung": "Art",
+        "quellen": [
+          "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2486",
+          "https://www.rhs.org.uk/plants/197177/alocasia-macrorrhizos/details"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südostasien und Ozeanien",
+      "native": "Zentrales Malesien bis Queensland (Murray-Inseln); durch langen Anbau schwer abgrenzbar.",
+      "introduced": "Hawaii, Samoa und Portugal",
+      "habitat": "Großwüchsig in feuchten tropischen Lebensräumen, mit aufrechtem, dickem Spross.",
+      "traits": [
+        "Rhizom",
+        "Ufer & Sumpf"
+      ],
+      "source": "https://powo.science.kew.org/taxon/60444565-2"
+    },
+    "imageSizes": [
+      [
+        1024,
+        768
+      ],
+      [
+        960,
+        703
+      ]
+    ]
+  },
+  {
+    "id": "ara-138",
+    "name": "Alocasia longiloba",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Lange Pfeilblätter mit weißlichen Hauptadern, oftmals dunkler oder purpurfarbener Unterseite. Zwei sehr unterschiedliche Formen derselben Art.",
+    "de": [],
+    "aliases": [
+      "Alocasia lowii",
+      "Alocasia watsoniana"
+    ],
+    "photos": [
+      [
+        "images/ara-138-0.jpg",
+        "KENPEI",
+        "CC BY 3.0",
+        "https://commons.wikimedia.org/wiki/File:Alocasia_lowii1.jpg",
+        "https://creativecommons.org/licenses/by/3.0"
+      ],
+      [
+        "images/ara-138-1.jpg",
+        "Photo by David J. Stang",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Alocasia_watsoniana_0zz.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Die Eltern der berühmten Amazonica",
+        "text": "Nicht aus dem Amazonasgebiet: Die im Handel als „Amazonica“ bekannte Alokasie ist eine Gartenhybride aus Alocasia longiloba und Alocasia sanderiana. Auch die vormals als A. lowii und A. watsoniana bezeichneten Pflanzen gehören nach Kew zu A. longiloba. Ein schönes Beispiel für die Variabilität einer Art.",
+        "geltung": "Art",
+        "quellen": [
+          "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=312551",
+          "https://powo.science.kew.org/taxon/84195-1"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südost- und Ostasien",
+      "native": "Südliches Yunnan und Guangdong bis westliches und zentrales Malesien.",
+      "introduced": "",
+      "habitat": "Tropische Wälder, sehr variabel; länglicher, gelegentlich knollig verdickter Wurzelstock.",
+      "traits": [
+        "Waldboden",
+        "Rhizom"
+      ],
+      "source": "https://powo.science.kew.org/taxon/84195-1",
+      "cultivation": "Die beiden Aufnahmen zeigen die früher als Alocasia lowii und A. watsoniana bezeichneten Formen. Beide gelten bei Kew als Synonyme."
+    },
+    "imageSizes": [
+      [
+        825,
+        1100
+      ],
+      [
+        960,
+        638
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-139",
+    "name": "Aglaonema pictum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Unregelmäßige, großflächige Flecken in mehreren Grün- und Cremetönen. Das gezeigte Kulturexemplar trägt ein auffälliges Tarnmuster.",
+    "de": [],
+    "aliases": [
+      "Aglaonema pictum var. tricolor"
+    ],
+    "photos": [
+      [
+        "images/ara-139-0.jpg",
+        "Seth Woodworth (isforinsects)",
+        "CC BY-SA 2.0",
+        "https://www.flickr.com/photos/30719633@N00/8550550078",
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine Pflanze im Tarnanzug",
+        "text": "Das bekannte Kulturexemplar „Tricolor“ besitzt ein erstaunlich camouflageartiges Muster aus verschiedenen Grüntönen und helleren Flecken. Das macht es zu einer begehrten Blattschmuckpflanze. Nicht jede Wildpflanze der Art sieht genauso aus; das Muster allein ist daher kein allgemeingültiger Schlüssel zur Artbestimmung.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.rhs.org.uk/plants/381889/aglaonema-pictum-tricolor-v/details",
+          "https://powo.science.kew.org/taxon/84094-1"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südostasien",
+      "native": "Sumatra einschließlich Nias (Indonesien).",
+      "introduced": "Assam (Indien), Trinidad und Tobago",
+      "habitat": "Feuchte tropische Wälder; langsam wachsende, immergrüne Waldpflanze.",
+      "traits": [
+        "Waldboden"
+      ],
+      "source": "https://powo.science.kew.org/taxon/84094-1",
+      "cultivation": "Gezeigt ist die panaschierte Kulturform „Tricolor“, nicht der gesamte Variationsbereich der Art."
+    },
+    "imageSizes": [
+      [
+        600,
+        449
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-140",
+    "name": "Aglaonema costatum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Dunkle, eher breite Blätter mit heller Mittelrippe und zahlreichen kleinen hellen Flecken; direkt neben dem Laub die kleinen Früchte.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-140-0.jpg",
+        "Krzysztof Golik",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Aglaonema_costatum_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-140-1.jpg",
+        "H. Zell",
+        "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Aglaonema_costatum_003.JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Der gefleckte Kolbenfaden",
+        "text": "Während viele Kolbenfäden im Alter kleine aufrechte Stämme bilden, wächst diese Art niedrig und breitet sich zu Gruppen aus. Das typische Blatt trägt eine helle Mittelrippe und viele unregelmäßige weiße Flecken; manche Formen sind weniger gefleckt. Der Artname verweist auf die auffallende Rippe.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1614",
+          "https://powo.science.kew.org/taxon/84052-1"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Süd- und Südostasien",
+      "native": "Bangladesh bis zur Malaiischen Halbinsel (Langkawi).",
+      "introduced": "",
+      "habitat": "Niedrige, ausläuferartig wachsende Gruppen im Regenwaldunterwuchs.",
+      "traits": [
+        "Waldboden"
+      ],
+      "source": "https://powo.science.kew.org/taxon/84052-1"
+    },
+    "imageSizes": [
+      [
+        960,
+        640
+      ],
+      [
+        825,
+        1100
+      ]
+    ]
+  },
+  {
+    "id": "ara-141",
+    "name": "Dieffenbachia seguine",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Breite, länglich-ovale Blätter mit cremefarbenen Flecken und oft fleischigem aufrechtem Stamm. Die gezeigten Muster variieren.",
+    "de": [
+      "Schweigrohrwurzel",
+      "Gefleckte Dieffenbachie"
+    ],
+    "aliases": [
+      "Dieffenbachia amoena",
+      "Dieffenbachia picta",
+      "Dieffenbachia maculata"
+    ],
+    "photos": [
+      [
+        "images/ara-141-0.jpg",
+        "Photo by David J. Stang",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Dieffenbachia_amoena_1zz.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-141-1.jpg",
+        "Adriana García Ramírez",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/65956401",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Warum Schweigrohr?",
+        "text": "Im Gewebe liegen feine Calciumoxalatnadeln (Raphiden), die bei Verletzung des Pflanzengewebes freigesetzt werden. Sie tragen zum Fraßschutz bei und können Schleimhäute stark reizen. Die weit verbreitete Zimmerpflanze ist ein Beispiel dafür, dass auffälliger Blattschmuck und wirksame Abwehrmechanismen gut zusammenpassen.",
+        "geltung": "Art",
+        "quellen": [
+          "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/",
+          "https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0029_bot.htm"
+        ]
+      },
+      {
+        "titel": "Viele Namen, eine Art",
+        "text": "Im Handel und in älteren Pflanzenbüchern tauchen häufig die Namen Dieffenbachia amoena, D. maculata und D. picta auf. Nach aktueller Abgrenzung bei Kew gehören sie zu D. seguine. Bei den zahlreichen Zierformen sind Muster und Farbe allein kein zuverlässiger Bestimmungsschlüssel.",
+        "geltung": "Art · Taxonomie",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/86911-1",
+          "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Tropisches Amerika",
+      "native": "Karibik bis südliches tropisches Südamerika.",
+      "introduced": "",
+      "habitat": "Feuchte Wälder, aufrechter immergrüner Spross; viele Zierformen.",
+      "traits": [
+        "Waldboden"
+      ],
+      "source": "https://powo.science.kew.org/taxon/86911-1",
+      "cultivation": "Dieffenbachia seguine umfasst viele gärtnerische Formen. Historische Namen wie D. amoena, D. maculata und D. picta gelten nach POWO als Synonyme."
+    },
+    "imageSizes": [
+      [
+        960,
+        640
+      ],
+      [
+        1022,
+        1024
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-142",
+    "name": "Adelonema wallisii",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Niedrige Gruppen mit breit elliptischen, unregelmäßig gelbgrün gescheckten Blättern. Früher in einer asiatisch-pazifischen Gattung geführt.",
+    "de": [],
+    "aliases": [
+      "Homalomena wallisii",
+      "Curmeria wallisii"
+    ],
+    "photos": [
+      [
+        "images/ara-142-0.jpg",
+        "Krzysztof Ziarnek, Kenraiz",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Homalomena_wallisii_kz01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-142-1.jpg",
+        "Chhe (talk)",
+        "Public domain",
+        "https://commons.wikimedia.org/wiki/File:HomalomenaWallisii.jpg",
+        ""
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine amerikanische Homalomena?",
+        "text": "Diese Art hieß lange Homalomena wallisii. Molekulare Untersuchungen führten 2016 dazu, die neotropischen Verwandten von der überwiegend asiatischen Gattung Homalomena zu trennen und Adelonema wieder anzuerkennen. Der ähnliche Habitus hat die tatsächlichen Verwandtschaftsverhältnisse also lange verschleiert.",
+        "geltung": "Art",
+        "quellen": [
+          "https://doi.org/10.1600/036364416X690732",
+          "https://powo.science.kew.org/taxon/77155029-1"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittel- und Südamerika",
+      "native": "Costa Rica, Panama und Kolumbien.",
+      "introduced": "",
+      "habitat": "Feuchter tropischer Waldboden; kurze, aromatische unterirdische Sprosse.",
+      "traits": [
+        "Waldboden",
+        "Rhizom"
+      ],
+      "source": "https://powo.science.kew.org/taxon/77155029-1"
+    },
+    "imageSizes": [
+      [
+        960,
+        720
+      ],
+      [
+        960,
+        720
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-143",
+    "name": "Lemna",
+    "group": "Lemnoideae",
+    "pages": "–",
+    "hint": "Kleine, flache grüne Sprossglieder mit meist einer einzigen Wurzel je Glied. Hier ist die Gattung gesucht.",
+    "de": [
+      "Wasserlinse",
+      "Wasserlinsen",
+      "Kleine Wasserlinse"
+    ],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-143-0.jpg",
+        "Attila Oláh",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/31863789",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "images/ara-143-1.jpg",
+        "Attila Oláh",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/31863789",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine Wurzel statt eines ganzen Wurzelbündels",
+        "text": "Die Kleine Wasserlinse (Lemna minor) bedeckt vielerorts Teiche in enormer Dichte. Im Unterschied zur Vielwurzeligen Teichlinse (Spirodela polyrhiza) hat jedes ihrer Sprossglieder nur eine Wurzel. Die winzigen Pflanzen vermehren sich überwiegend vegetativ. Ähnliche Arten lassen sich auf Übersichtsaufnahmen kaum sicher trennen.",
+        "geltung": "Gattung · Artbeispiel",
+        "quellen": [
+          "https://plants.ces.ncsu.edu/plants/lemna-minor/common-name/common-duckweed/",
+          "https://oswego.edu/academics/opportunities/rice_creek_field_station/biology/plants/digital_illustrated_flora/Flora/describe_monocots.html"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Weltweit",
+      "native": "Kosmopolitisch; unterschiedliche Arten in temperaten bis tropischen Gewässern, unter anderem in Deutschland.",
+      "introduced": "",
+      "habitat": "Kleine frei schwimmende Sprossglieder; manche Arten teilweise untergetaucht.",
+      "traits": [
+        "Gewässer",
+        "Frei schwimmend"
+      ],
+      "source": "https://powo.science.kew.org/taxon/23865-1"
+    },
+    "imageSizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        768
+      ]
+    ],
+    "exemplar": "Lemna minor"
+  },
+  {
+    "id": "ara-144",
+    "name": "Xanthosoma sagittifolium",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Große Pfeilblätter, Blattstiel sitzt am tiefen Einschnitt und nicht mitten in der Spreite. Weißlicher Blütenstand.",
+    "de": [
+      "Tannia",
+      "Malanga"
+    ],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-144-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/35526802",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/ara-144-1.jpg",
+        "keesgroenendijk",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/59927943",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Der amerikanische Verwandte des Taro",
+        "text": "Tannia oder Malanga ist eine bedeutende stärkehaltige Kulturpflanze in tropischen Regionen. Im Unterschied zu Colocasia setzt der Blattstiel bei dieser Art am basalen Einschnitt statt innerhalb der Spreite an. Beide werden als „cocoyam“ bezeichnet, sind aber unterschiedliche Gattungen mit unterschiedlichen Domestikationsgeschichten.",
+        "geltung": "Art",
+        "quellen": [
+          "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2168",
+          "https://plantatlas.usf.edu/flip/plant.aspx?id=168",
+          "https://cropgenebank.sgrp.cgiar.org/images/file/other_crops/Major_Aroids_ENG.pdf"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittel- und Südamerika",
+      "native": "Costa Rica bis zum südlichen tropischen Südamerika.",
+      "introduced": "Indien, Borneo und Puerto Rico",
+      "habitat": "Feuchter tropischer Waldboden; großblättrig, unterirdische verdickte Sprosse.",
+      "traits": [
+        "Waldboden",
+        "Knolle"
+      ],
+      "source": "https://powo.science.kew.org/taxon/89373-1"
+    },
+    "imageSizes": [
+      [
+        768,
+        1024
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-145",
+    "name": "Philodendron hederaceum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Glatte, tief herzförmige Blätter mit spitzer Spitze an langen kletternden Trieben. Am neuen Blatt sitzt ein separates Niederblatt.",
+    "de": [
+      "Herzblatt-Philodendron",
+      "Kletterphilodendron"
+    ],
+    "aliases": [
+      "Philodendron scandens",
+      "Philodendron oxycardium",
+      "Philodendron hederaceum var. oxycardium",
+      "Philodendron hederaceum var. hederaceum"
+    ],
+    "photos": [
+      [
+        "images/ara-145-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/336441834",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/ara-145-1.jpg",
+        "Alex Popovkin, Bahia, Brazil from Brazil",
+        "CC BY 2.0",
+        "https://commons.wikimedia.org/wiki/File:Philodendron_hederaceum_(Jacq.)_Schott_(8385533191).jpg",
+        "https://creativecommons.org/licenses/by/2.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Vom Ampeltopf in die Baumkrone",
+        "text": "Der Herzblatt-Philodendron ist eine der klassischen hängenden Zimmerpflanzen. Im Wald nutzt er seine Haftwurzeln zum Klettern. Mit zunehmender Entwicklung werden die Blätter größer. Ein eigenständiges, später vertrocknendes Niederblatt am Austrieb (Kataphyll) hilft bei der Abgrenzung von ähnlich wirkenden Efeututen.",
+        "geltung": "Art",
+        "quellen": [
+          "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/",
+          "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittel- und Südamerika",
+      "native": "Mexiko bis ins tropische Amerika, einschließlich der Karibik.",
+      "introduced": "",
+      "habitat": "Kletternde immergrüne Waldpflanze, an Bäumen und Stämmen wurzelnd.",
+      "traits": [
+        "Kletternd"
+      ],
+      "source": "https://powo.science.kew.org/taxon/87797-1"
+    },
+    "imageSizes": [
+      [
+        1024,
+        683
+      ],
+      [
+        622,
+        1100
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-146",
+    "name": "Philodendron erubescens",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Rot gefärbte Blattstiele und Sprosse, länglich-herzförmige Blätter; kräftig rote Spatha mit hellem Kolben.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-146-0.jpg",
+        "Filo gèn'",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Philodendron_erubescens_(angiospermes).jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-146-1.jpg",
+        "Opsylac",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Fleur_de_Philodendron_erubescens_(face).jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Von Rot zu Pink Princess",
+        "text": "Die rötlich gefärbten Stiele erklären den Artnamen erubescens („errötend“). Die populäre rosa panaschierte „Pink Princess“ wird in der Gartenliteratur dieser Art zugeordnet. Ihre rosa Blattbereiche sind eine gärtnerische Besonderheit; die wildtypischen Pflanzen besitzen nicht das auffällige rosa Muster der Zierform.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.rhs.org.uk/plants/69146/philodendron-erubescens/details",
+          "https://www.rhs.org.uk/plants/535508/philodendron-erubescens-marble-v/details"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südamerika",
+      "native": "Kolumbien.",
+      "introduced": "",
+      "habitat": "Kletterpflanze im feuchten Tropenwald, mit rötlich gefärbten Sprossen und Blattstielen.",
+      "traits": [
+        "Kletternd"
+      ],
+      "source": "https://powo.science.kew.org/taxon/87759-1"
+    },
+    "imageSizes": [
+      [
+        960,
+        720
+      ],
+      [
+        756,
+        1100
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-147",
+    "name": "Anthurium plowmanii",
+    "group": "Pothoideae",
+    "pages": "–",
+    "hint": "Ausladende Blattrosette mit langen, kräftig gewellten Blatträndern und einer auffälligen roten Fruchtähre.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-147-0.jpg",
+        "Mokkie",
+        "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Bird%27s_Nest_Anthurium_(Anthurium_plowmanii).jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ],
+      [
+        "images/ara-147-1.jpg",
+        "Krzysztof Ziarnek, Kenraiz",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Anthurium_plowmanii_kz01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Vogelnest mit Wellenkanten",
+        "text": "Nicht alle Anthurien haben herzförmige Blätter. Dieses Vogelnest-Anthurium bildet eine große Rosette ledriger, oft über einen Meter langer Blätter. Die breit gewellten Ränder sind ein auffälliges Merkmal. In der Züchtung wurden besonders stark gekräuselte und kompakter wachsende Formen ausgewählt.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/272351-2/general-information",
+          "https://www.aroidsociety.org/TAP/species/anthplowman.php",
+          "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1678"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südamerika",
+      "native": "Nordperu und Bolivien bis Westbrasilien und Paraguay.",
+      "introduced": "",
+      "habitat": "Auf Bäumen oder Felsen, auch in saisonal trockenen tropischen Lebensräumen.",
+      "traits": [
+        "Aufsitzer"
+      ],
+      "source": "https://powo.science.kew.org/taxon/272351-2"
+    },
+    "imageSizes": [
+      [
+        960,
+        540
+      ],
+      [
+        786,
+        1100
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-148",
+    "name": "Alocasia sanderiana",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Tief gelappte, schmale Pfeilblätter mit auffallend heller Nervatur und hellem Rand. Nicht mit dem oft ähnlich angebotenen Gartenhybrid verwechseln.",
+    "de": [
+      "Sanders Pfeilblatt"
+    ],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-148-0.jpg",
+        "NKSTTSSHNVN",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Alocasia_sanderiana_nobilis_NKS.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-148-1.jpg",
+        "Obsidian Soul",
+        "CC0",
+        "https://commons.wikimedia.org/wiki/File:Alocasia_sanderiana_from_Bukidnon_001.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Das Kris-Pfeilblatt",
+        "text": "Der tiefe, wellig eingeschnittene Blattrand erinnert an die Klinge eines südostasiatischen Kris-Dolches. Die Art kommt ursprünglich nur auf den Philippinen vor. Gemeinsam mit Alocasia longiloba ist sie ein Elternteil der berühmten Gartenhybride „Amazonica“, zu deren gärtnerischen Auslesen auch „Polly“ gehört.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/84242-1/general-information",
+          "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=312551"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südostasien",
+      "native": "Mindanao (Philippinen).",
+      "introduced": "",
+      "habitat": "Feuchter tropischer Wald, rhizomatös und immergrün.",
+      "traits": [
+        "Waldboden",
+        "Rhizom"
+      ],
+      "source": "https://powo.science.kew.org/taxon/84242-1"
+    },
+    "imageSizes": [
+      [
+        960,
+        640
+      ],
+      [
+        825,
+        1100
+      ]
+    ],
+    "guided": true
+  },
+  {
+    "id": "ara-149",
+    "name": "Montrichardia",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Pfeilartige Blätter an hohen, teils deutlich verdickten, aufrechten Sprossachsen; oft große Bestände am Gewässerufer. Gesucht ist die Gattung.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-149-0.jpg",
+        "Filo gèn'",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Montrichardia_arborescens_(Araceae)_10.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-149-1.jpg",
+        "Filo gèn'",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Montrichardia_arborescens_(Araceae)_03.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Aronstabgewächs, das wie ein kleiner Baum aussieht",
+        "text": "Montrichardia bildet in überschwemmten tropischen Lebensräumen hohe, kräftige, manchmal stachelige Sprosse und dichte Bestände. Die Blätter sitzen vor allem an den oberen Enden. Im Gegensatz zu den frei schwimmenden Wasserlinsen ist sie ein hoch aufragendes, am Boden verwurzeltes Sumpfgewächs.",
+        "geltung": "Gattung · Artbeispiel",
+        "quellen": [
+          "https://idtools.org/appw/index.cfm?entityID=4939&packageID=1130",
+          "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2236"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittel- und Südamerika",
+      "native": "Tropisches Amerika, von Belize bis Bolivien und Brasilien, einschließlich Teilen der Karibik.",
+      "introduced": "",
+      "habitat": "Verlandungszonen, Sümpfe und Flussufer; kräftige aufrechte Sprosse mit Blättern im oberen Bereich.",
+      "traits": [
+        "Ufer & Sumpf",
+        "Gewässer"
+      ],
+      "source": "https://powo.science.kew.org/taxon/331241-2"
+    },
+    "imageSizes": [
+      [
+        960,
+        720
+      ],
+      [
+        826,
+        1100
+      ]
+    ],
+    "exemplar": "Montrichardia arborescens"
+  },
+  {
+    "id": "ara-150",
+    "name": "Anthurium wendlingeri",
+    "group": "Pothoideae",
+    "pages": "–",
+    "hint": "Lange, schmale, herabhängende Blätter wie Bänder; spiralig gewundener heller, frei hängender Kolben.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-150-0.jpg",
+        "Krzysztof Ziarnek, Kenraiz",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Anthurium_wendlingeri_kz01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-150-1.jpg",
+        "Ping an Chang",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:%E5%9E%82%E8%91%89%E8%8A%B1%E7%87%AD_Anthurium_wendlingeri_20190806183918_01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Kolben als Korkenzieher",
+        "text": "Viele Anthurien tragen gerade Kolben, doch bei dieser Art kann der zunächst gerade Kolben im Verlauf seiner Entwicklung spiralig werden und bis zu 80 cm Länge erreichen. Anders als bei der ebenfalls spiraligen Flamingoblume Anthurium scherzerianum hängen hier auch die schmalen, bandförmigen Blätter herunter.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.missouribotanicalgarden.org/Portals/0/staff/PDFs/croat/ARevisionGenusAnthuriumMexicoCentralAmericaPart%20I.pdf#page=205",
+          "https://powo.science.kew.org/taxon/15824-2"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittel- und Südamerika",
+      "native": "Südöstliches Nicaragua bis nordwestliches Kolumbien.",
+      "introduced": "",
+      "habitat": "Epiphytisch in feuchtwarmen Tropenwäldern, mit langen hängenden Blättern.",
+      "traits": [
+        "Aufsitzer"
+      ],
+      "source": "https://powo.science.kew.org/taxon/15824-2"
+    },
+    "imageSizes": [
+      [
+        733,
+        1100
+      ],
+      [
+        825,
+        1100
       ]
     ]
   }
