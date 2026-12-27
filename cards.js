@@ -1455,7 +1455,9 @@ const cards = [
       "Wasserbrotwurzel",
       "Taro-Pflanze"
     ],
-    "aliases": [],
+    "aliases": [
+      "Colocasia antiquorum"
+    ],
     "photos": [
       [
         "images/ara-031-0.jpg",
@@ -1479,6 +1481,14 @@ const cards = [
         "geltung": "Art",
         "quellen": [
           "https://cen.acs.org/biological-chemistry/biochemistry/Chemistry-Pictures-Waxwater-off/97/web/2019/06"
+        ]
+      },
+      {
+        "titel": "Taro und Antiquorum",
+        "text": "Colocasia antiquorum ist bei Kew ein Synonym von Colocasia esculenta. Die Namen können in der gärtnerischen Literatur unterschiedlich verwendet werden; hier bezeichnet die Karte dieselbe akzeptierte Art, sodass beide Namen als Lösung gelten.",
+        "geltung": "Art · Taxonomie",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/1170772-2"
         ]
       }
     ],
@@ -2098,6 +2108,7 @@ const cards = [
     "pages": "—",
     "hint": "Breite, glockenartige Spatha und ein massiver, dunkelvioletter, runzliger Kolbenanhang.",
     "de": [
+      "Elefantenkartoffel",
       "Elefantenfuß-Yams",
       "Elefantenfuß-Yam"
     ],
@@ -2127,7 +2138,8 @@ const cards = [
         "geltung": "Art",
         "quellen": [
           "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1659",
-          "https://powo.science.kew.org/taxon/60444138-2/general-information"
+          "https://powo.science.kew.org/taxon/60444138-2/general-information",
+          "https://lhl.hessen.de/fachartikel/der-elefantenfuss-ein-exotisches-wurzelgemuese"
         ]
       }
     ],
@@ -5306,6 +5318,746 @@ const cards = [
         "Kletternd"
       ],
       "source": "https://powo.science.kew.org/taxon/87046-1"
+    }
+  },
+  {
+    "id": "ara-121",
+    "name": "Arisaema nepenthoides",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Breit umgeschlagene, gestreifte Haube mit seitlich ausladendem Rand; gefleckter Blattstiel.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-121-0.jpg",
+        "peganum from Small Dole, England",
+        "CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_nepenthoides_(26634333461).jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ],
+      [
+        "images/ara-121-1.jpg",
+        "peganum from Small Dole, England",
+        "CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_nepenthoides_(26623873951).jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Kannenpflanzen-Look ohne Verdauungsfalle",
+        "text": "Der Artname nepenthoides spielt auf die Ähnlichkeit der Spatha zu den Kannen von Nepenthes an. Der Blütenstand dient der Bestäubung, nicht dem Nährstoffgewinn durch Insektenverdauung. Die seitlich ausladenden Ränder und die auffällige Zeichnung unterscheiden ihn von vielen anderen Feuerkolben.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85736-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Himalaya und angrenzendes Südostasien",
+      "native": "Nepal bis Westchina",
+      "introduced": "",
+      "habitat": "Bergwälder und Gebüsche; saisonaler Knollengeophyt.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85736-1"
+    }
+  },
+  {
+    "id": "ara-122",
+    "name": "Amorphophallus myosuroides",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Laos · Winziger Vertreter mit teils silbrig gezeichneten Blattadern und sehr schlankem, hellem Kolbenanhang. Die abgebildete Knolle allein wäre nicht sicher bestimmbar.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-122-0.jpg",
+        "Enzo^",
+        "CC BY 3.0",
+        "https://commons.wikimedia.org/wiki/File:Amorphophallus_myosuroides_tuber.JPG",
+        "https://creativecommons.org/licenses/by/3.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Riese im Miniaturformat",
+        "text": "Schon Knollen von nur anderthalb bis zwei Zentimetern Durchmesser können blühen. Die helle, wenige Zentimeter lange Spatha wird von einem wesentlich längeren Kolbenanhang überragt. Im Vergleich zur Titanenwurz zeigt diese Art, wie weit die Größenunterschiede innerhalb derselben Gattung reichen.",
+        "geltung": "Art",
+        "quellen": [
+          "https://pacificbulbsociety.org/pbswiki/index.php/Amorphophallus_myosuroides",
+          "https://doi.org/10.1080/23802359.2026.2722749"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südostasien",
+      "native": "Laos",
+      "introduced": "",
+      "habitat": "Kleiner tropischer Knollengeophyt; oft mit auffällig gezeichnetem Blatt.",
+      "traits": [
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77097845-1",
+      "extra": [
+        "https://doi.org/10.1080/23802359.2026.2722749",
+        "Blattfoto in Abb. 1 der Fachpublikation"
+      ]
+    },
+    "guided": true
+  },
+  {
+    "id": "ara-123",
+    "name": "Amorphophallus albus",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Helle, längliche Spatha; in Südchina beheimatete Art mit unterirdischen Ausläufern.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-123-0.jpg",
+        "Cyrille Claudel (Claudel und Lev-Yadun 2021, Abb. 1b; Ausschnitt)",
+        "CC BY 4.0",
+        "https://doi.org/10.1080/15592324.2021.1991712",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Kolben ohne Eingangssperre",
+        "text": "Bei dieser Art liegen die männlichen und weiblichen Blütenzonen während der Blüte offen zugänglich. Anders als bei manchen anderen Vertretern der Gattung bildet die Spatha keine stark eingeschnürte Blütenkammer. Die vergleichende Forschung zur Bestäubung nutzt solche Unterschiede, um die Vielfalt der Blütenstände zu erklären.",
+        "geltung": "Art",
+        "quellen": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9208769/",
+          "https://powo.science.kew.org/taxon/972136-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "Südchina",
+      "introduced": "",
+      "habitat": "Knollengeophyt; bildet unterirdische Ausläufer.",
+      "traits": [
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A972136-1"
+    }
+  },
+  {
+    "id": "ara-124",
+    "name": "Amorphophallus napalensis",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Grünliche, länglich-dreieckige Spatha; fein warziger Kolbenanhang. Himalaya bis Myanmar.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-124-0.jpg",
+        "Rejoice Gassah",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/26904424",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "images/ara-124-1.jpg",
+        "Wallich, N. (1786 - 1854)",
+        "Public domain",
+        "https://commons.wikimedia.org/wiki/File:Amorphophallus_napalensis.jpg",
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Die Warzen auf dem Kolben",
+        "text": "Ein markantes Merkmal dieser Art ist die warzige Oberfläche des sterilen Kolbenanhangs. Der warzige Fortsatz unterscheidet sie unter anderem von anderen indischen Vertretern mit glattem Anhang. Der Name napalensis bewahrt übrigens eine historische latinisierte Schreibweise des Landesnamens Nepal.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.aroidpedia.com/journal/amorphophallus-napalensis"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Süd- und Südostasien",
+      "native": "Nepal bis Myanmar",
+      "introduced": "",
+      "habitat": "Knollengeophyt feuchter tropischer Lebensräume.",
+      "traits": [
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A969029-1"
+    }
+  },
+  {
+    "id": "ara-125",
+    "name": "Arisaema amurense",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Grüne bis purpurne Haube mit gebogenem Rand; Blatt meist mit fünf breiten Teilblättchen.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-125-0.jpg",
+        "Krzysztof Ziarnek, Kenraiz",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_amurense_kz01.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      [
+        "images/ara-125-1.jpg",
+        "Krzysztof Ziarnek, Kenraiz",
+        "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_amurense_kz1.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Nicht jedes Blatt ist gleich gebaut",
+        "text": "Bei dieser Art kann selbst die Anzahl der Teilblättchen variieren. Meist sind es fünf, gelegentlich weniger. Ein einzelnes Blatt reicht daher nicht als sicheres Artmerkmal; die Gestalt des Hochblatts und die Kombination mehrerer Merkmale sind für die Bestimmung entscheidend.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85565-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "Russischer Ferner Osten, Nordostchina, Korea und Japan",
+      "introduced": "",
+      "habitat": "Temperierte Wälder; überdauernde Knolle.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85565-1"
+    }
+  },
+  {
+    "id": "ara-126",
+    "name": "Arisaema ciliatum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Viele schmale radial angeordnete Teilblättchen; gestreifte braune Haube mit langem Schwanz.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-126-0.jpg",
+        "peganum",
+        "CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_ciliatum_-_Flickr_-_peganum_(1).jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ],
+      [
+        "images/ara-126-1.jpg",
+        "peganum",
+        "CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_ciliatum_-_Flickr_-_peganum_(2).jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine Blattsilhouette wie ein ausgefranster Schirm",
+        "text": "Die zahlreichen schmalen Teilblättchen enden in langen Spitzen. Auch der Saum des Hochblatts beziehungsweise seine Spitze kann sehr stark verlängert sein. Solche auffälligen Formen sind ein gutes Erkennungsmerkmal in Kombination mit dem Blütenstand, aber kein Beleg für besonders nahe Verwandtschaft mit ähnlich aussehenden Arten.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85603-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "Meghalaya (Indien), West-Sichuan und Nordwest-Yunnan (China)",
+      "introduced": "",
+      "habitat": "Bergwälder und Gebüsche; knollig.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85603-1"
+    }
+  },
+  {
+    "id": "ara-127",
+    "name": "Arisaema costatum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Drei breite, auffällig gerippte Teilblättchen; schmaler purpur gestreifter Blütenstand mit langem Fortsatz.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-127-0.jpg",
+        "Sagnik Dutta Roy",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/207111304",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "images/ara-127-1.jpg",
+        "Sagnik Dutta Roy",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/207111304",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Gerippte Blätter und eine lange Kolbenspitze",
+        "text": "Die auffällig hervortretenden Rippen der drei großen Teilblätter erklären den Namen costatum, das auf Rippen verweist. Dazu kommt ein stark verlängerter, oft gebogener Kolbenanhang. Kombiniert man diese Merkmale, entsteht ein wesentlich charakteristischeres Gesamtbild als bei einer bloßen Betrachtung der Farbe der Spatha.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85614-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südasien",
+      "native": "Himalaya bis Südtibet",
+      "introduced": "",
+      "habitat": "Bergwald und feuchte schattige Standorte; Knollengeophyt.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85614-1"
+    }
+  },
+  {
+    "id": "ara-128",
+    "name": "Arisaema griffithii",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Breite, fast schildartige Kapuze mit feiner Netzzeichnung; drei große Teilblättchen.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-128-0.jpg",
+        "Siddarth Machado",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/38565282",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "images/ara-128-1.jpg",
+        "Siddarth Machado",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/38563319",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine Kapuze wie der Kopf einer Kobra",
+        "text": "Die ungewöhnlich breite, stark überhängende Spatha besitzt ein auffälliges Netz aus helleren Adern. Der Spadixanhang kann sehr lang und fadenförmig auslaufen. Farbe und Zeichnung sind variabel; die kräftige Haubenform zusammen mit dem dreiteiligen Blatt macht diese Art zu einem besonders markanten Feuerkolben.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85657-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südasien",
+      "native": "Nepal bis Darjeeling und Nordwesttibet",
+      "introduced": "",
+      "habitat": "Montane Wälder und Gebüsche; Knollengeophyt.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85657-1"
+    }
+  },
+  {
+    "id": "ara-129",
+    "name": "Arisaema kiushianum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Japan · Dunkelpurpurne Spatha mit weißer T-Zeichnung und sehr langem, peitschenförmigem Kolbenanhang.",
+    "de": [],
+    "aliases": [
+      "Flagellarisaema kiushianum"
+    ],
+    "photos": [
+      [
+        "https://live.staticflickr.com/4161/33526603544_b27cc53857.jpg",
+        "Leonora (Ellie) Enking (wallygrom)",
+        "CC BY-SA 2.0",
+        "https://www.flickr.com/photos/33037982@N04/33526603544/",
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Eine Angelrute aus dem Blütenstand",
+        "text": "Ein fadenförmiger Kolbenanhang ragt weit aus der Spatha heraus. Die weiße T-förmige Zeichnung im Inneren kontrastiert mit der purpurnen Haube. Diese Merkmale sind auch bei anderen japanischen Arten abgewandelt zu finden; hier zählt die konkrete Kombination mit den geteilten Blättern.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.rhs.org.uk/plants/1555/arisaema-kiushianum/details",
+          "https://keiko65.sakura.ne.jp/yamaaruki2/aso/aso01_06/himeurasimaso210427.html"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "Japan · westliches Honshū, Kyūshū",
+      "introduced": "",
+      "habitat": "Temperierte, schattige Wälder; Knollengeophyt.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85688-1",
+      "extra": [
+        "https://www.flickr.com/photos/33037982@N04/33526603544/",
+        "Externes Referenzfoto"
+      ]
+    },
+    "guided": true
+  },
+  {
+    "id": "ara-130",
+    "name": "Arisaema utile",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Gebogene, grün gestreifte Haube; meist drei Teilblättchen, teils mit rötlichem Rand.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-130-0.jpg",
+        "John Kenrick Gibson",
+        "CC0",
+        "https://commons.wikimedia.org/wiki/File:Arisaema_utile_-_John_Kenrick_Gibson_-_206241684.jpeg",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Geschlechter auf verschiedenen Pflanzen",
+        "text": "Die kleinen Einzelblüten sind eingeschlechtlich; bei dieser Art treten männliche und weibliche Blütenstände gewöhnlich auf verschiedenen Pflanzen auf. Die deutlich gezeichneten Blätter und der gebogene Blütenstand helfen, die Art zu erkennen. Die Fortpflanzung lässt sich aber nicht allein aus der äußeren Form der Spatha ableiten.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85854-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südasien",
+      "native": "Nordostpakistan bis West-Yunnan und Nordmyanmar",
+      "introduced": "",
+      "habitat": "Bergwälder und schattige, feuchte Standorte.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85854-1"
+    }
+  },
+  {
+    "id": "ara-131",
+    "name": "Arisarum vulgare",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Kleine gestreifte Röhre mit gebogener Haube und herausragendem Kolben; herz- bis pfeilförmige Blätter.",
+    "de": [
+      "Gemeiner Krummstab"
+    ],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-131-0.jpg",
+        "Marios Thoma",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/197595428",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "images/ara-131-1.jpg",
+        "Hectonichus",
+        "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Araceae_-_Arisarum_vulgare_(2).JPG",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Wie eine kleine Mönchskapuze",
+        "text": "Bei Arisarum vulgare ist der Blütenstand eine kleine gestreifte Röhre mit einer abschirmenden Haube. Beim verwandten Mauseschwanz-Aronstab Arisarum proboscideum läuft dagegen die Spatha in einen auffallend langen Schwanz aus. So kann man zwei Vertreter derselben Gattung besonders gut direkt vergleichen.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/85902-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Mittelmeerraum und Westasien",
+      "native": "Mittelmeerraum bis Westtranskaukasien",
+      "introduced": "",
+      "habitat": "Mediterrane Gebüsche, lichte Wälder und steinige Standorte.",
+      "traits": [
+        "Waldboden",
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A85902-1"
+    }
+  },
+  {
+    "id": "ara-132",
+    "name": "Gorgonidium intermedium",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Peruanisches Aronstabgewächs mit überwiegend brauner, aufrechter Spatha und kurzem körnigem Kolben.",
+    "de": [],
+    "aliases": [
+      "Spathantheum intermedium"
+    ],
+    "photos": [
+      [
+        "images/ara-132-0.jpg",
+        "Jean-Paul Boerekamps",
+        "CC0",
+        "https://commons.wikimedia.org/wiki/File:Gorgonidium_intermedium_112882994.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/ara-132-1.jpg",
+        "Daderot",
+        "CC0",
+        "https://commons.wikimedia.org/wiki/File:Gorgonidium_intermedium_-_Kew_Gardens,_London_-_DSC03348.jpg",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Aronstabgewächs hoch in den Anden",
+        "text": "Die Art ist aus der Region Cusco dokumentiert und wurde ursprünglich in die Gattung Spathantheum gestellt. Ihre Merkmalskombination, darunter die Verwachsung des unteren Kolbenbereichs mit der Spatha, ist ein Beispiel dafür, warum taxonomische Abgrenzungen bei den Andenaroiden anspruchsvoll sein können.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/60427973-2"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südamerika",
+      "native": "Peru · Anden",
+      "introduced": "",
+      "habitat": "Hochmontane Lebensräume; terrestrischer Geophyt.",
+      "traits": [
+        "Knolle",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A60427973-2"
+    }
+  },
+  {
+    "id": "ara-133",
+    "name": "Sauromatum giganteum",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Ungeteiltes, herz- bis pfeilförmiges Blatt und dunkle, zugespitzte Spatha.",
+    "de": [],
+    "aliases": [
+      "Typhonium giganteum"
+    ],
+    "photos": [
+      [
+        "images/ara-133-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/409540010",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/ara-133-1.jpg",
+        "peganum",
+        "CC BY-SA 2.0",
+        "https://commons.wikimedia.org/wiki/File:Typhonium_giganteum_-_Flickr_-_peganum.jpg",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Mehrere Formen steriler Blüten",
+        "text": "Zwischen den weiblichen und männlichen Blütenzonen befinden sich sterile Staubblattorgane, die entlang des Kolbens unterschiedliche Gestalt haben: von keulenartig bis stark reduziert. Diese kleinen Strukturen veranschaulichen die morphologische Vielfalt innerhalb der Areae. Die Art hieß früher Typhonium giganteum.",
+        "geltung": "Art",
+        "quellen": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=250095711",
+          "https://doi.org/10.1002/tax.592009"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "Südtibet bis China",
+      "introduced": "",
+      "habitat": "Grasland, Feldränder und Bachufer; geophytisch.",
+      "traits": [
+        "Rhizom",
+        "Saisonal"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77104738-1"
+    }
+  },
+  {
+    "id": "ara-134",
+    "name": "Pinellia cordata",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Herzförmige, ungeteilte Blätter mit hellen Adern; kleine Brutknöllchen am Blattstiel.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-134-0.jpg",
+        "KENPEI",
+        "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Pinellia_cordata1.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      [
+        "images/ara-134-1.jpg",
+        "Wang.QG",
+        "CC BY 4.0",
+        "https://www.inaturalist.org/observations/218646051",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ableger direkt am Blatt",
+        "text": "Bei dieser Pinellia können Brutknöllchen sowohl am Blattstiel als auch unmittelbar am Übergang zur Blattspreite entstehen. Daraus können neue Pflanzen wachsen, ohne dass zuvor Bestäubung und Samenbildung stattfinden müssen. Die herzförmigen Blätter unterscheiden sie zudem gut von Pinellia ternata mit ihren geteilten Blättern.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/88082-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Ostasien",
+      "native": "China",
+      "introduced": "",
+      "habitat": "Schattige Wälder und feuchte Böden; Knollengeophyt.",
+      "traits": [
+        "Waldboden",
+        "Knolle"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A88082-1"
+    }
+  },
+  {
+    "id": "ara-135",
+    "name": "Zantedeschia rehmannii",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Schmale, lanzettliche Blätter und eine oft rosafarbene, trichterförmige Spatha.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-135-0.jpg",
+        "iNaturalist · dokumentierte Beobachtung",
+        "CC0 1.0",
+        "https://www.inaturalist.org/observations/240119085",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      [
+        "images/ara-135-1.jpg",
+        "ethanmdavidson",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/366343989",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Nicht jede Calla ist eine Sumpfpflanze",
+        "text": "Anders als die bekannte, häufig an Feuchtstandorten wachsende Zantedeschia aethiopica hat diese Art schmale Blätter und eine saisonale Wachstumsphase. Sie trägt oft rosa getönte Hochblätter und gehört zu den wichtigen Ausgangsarten farbiger Gartencalla-Hybriden. Die Art selbst ist kein Hybrid.",
+        "geltung": "Art",
+        "quellen": [
+          "https://pza.sanbi.org/zantedeschia-rehmannii",
+          "https://powo.science.kew.org/taxon/89425-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Südliches Afrika",
+      "native": "Mosambik bis Südafrika",
+      "introduced": "",
+      "habitat": "Saisonale, terrestrische Geophytin; Grasland und felsige Hänge.",
+      "traits": [
+        "Saisonal",
+        "Rhizom"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A89425-1"
+    }
+  },
+  {
+    "id": "ara-136",
+    "name": "Amorphophallus muelleri",
+    "group": "Aroideae",
+    "pages": "–",
+    "hint": "Brutknöllchen an den Verzweigungen des vielfach geteilten Blattes; blassrosa bis purpurne Spatha.",
+    "de": [],
+    "aliases": [],
+    "photos": [
+      [
+        "images/ara-136-0.jpg",
+        "lejones417",
+        "CC BY-SA 4.0",
+        "https://www.inaturalist.org/observations/237314799",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "images/ara-136-1.jpg",
+        "Rillke",
+        "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Amorphophallus_muelleri_01.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ]
+    ],
+    "facts": [
+      {
+        "titel": "Ein Blatt als Kinderstube",
+        "text": "Bei dieser Art entstehen zahlreiche kleine Brutknöllchen in den Verzweigungen der Blattspreite. Sie können sich ablösen und eigenständig weiterwachsen – eine effiziente vegetative Vermehrung. In Südostasien wird die Art als Porang kultiviert, unter anderem als Rohstoffquelle für Glucomannan.",
+        "geltung": "Art",
+        "quellen": [
+          "https://powo.science.kew.org/taxon/84409-1/general-information"
+        ]
+      }
+    ],
+    "profile": {
+      "region": "Süd- und Südostasien",
+      "native": "Assam bis westliches Malesien",
+      "introduced": "",
+      "habitat": "Tropische, saisonale Knollenpflanze.",
+      "traits": [
+        "Knolle",
+        "Saisonal",
+        "Waldboden"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A84409-1"
     }
   }
 ];
