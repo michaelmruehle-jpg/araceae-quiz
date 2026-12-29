@@ -8,16 +8,17 @@ function save(){try{localStorage.setItem('araceae-1',JSON.stringify(db))}catch{t
 function theme(){document.body.classList.toggle('day',!db.night);$('theme').innerHTML=icon(db.night?'light':'moon');$('theme').ariaLabel=db.night?'Helle Ansicht':'Dunkle Ansicht'}
 $('theme').onclick=()=>{db.night=!db.night;theme();save()};theme()
 const groups=[...new Set(cards.map(x=>x.group))],pick=a=>a[Math.floor(Math.random()*a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-const known=()=>cards.filter(x=>db.seen[x.id]),rank=c=>c.name.includes(' ')?'Art':'Gattung'
+const activeCards=cards.filter(c=>!c.referenceOnly),isLearned=c=>!!db.seen[c.id]&&(db.seen[c.id].version||1)===(c.quizRevision||1),known=()=>activeCards.filter(isLearned),rank=c=>c.name.includes(' ')?'Art':'Gattung'
 let q,archive=false,detail=null,filter='',photo=0
 function next(){
- let fresh=cards.filter(x=>!db.seen[x.id]),past=known().filter(x=>x!==q?.c&&x.id!==db.last)
+ let fresh=activeCards.filter(x=>!isLearned(x)),past=known().filter(x=>x!==q?.c&&x.id!==db.last)
  let due=past.filter(x=>db.seen[x.id].due<=Date.now()||db.seen[x.id].pin).sort((a,b)=>db.seen[a.id].due-db.seen[b.id].due)
- let c=(db.count%4===3&&due[0])||pick(fresh)||due[0]||pick(past)||pick(cards)
+ let c=(db.count%4===3&&due[0])||pick(fresh)||due[0]||pick(past)||pick(activeCards)
  startCard(c)
 }
 function startCard(c){
- q={c,step:0,answer:'',options:shuffle([c.group,...shuffle(groups.filter(g=>g!==c.group)).slice(0,2)]),clean:true,hint:!!c.guided,photo:0}
+ if(c.referenceOnly){archive=true;detail=c;photo=0;render();return}
+ q={c,step:0,answer:'',options:shuffle([c.group,...shuffle(groups.filter(g=>g!==c.group)).slice(0,2)]),clean:true,hint:!!c.guided,usedHint:false,photo:0}
  learn()
 }
 function learn(){archive=false;detail=null;photo=q.photo;render()}
@@ -27,9 +28,9 @@ function foot(){
  $('practice').className=""
  let k=known().length
  $('learn').className=archive?'':'active';$('archive').className=archive?'active':''
- $('foot').innerHTML='<div class="meter"><div class="bar"><b style="width:'+100*k/cards.length+'%"></b></div>'+k+' von '+cards.length+' entdeckt</div><button onclick="about()">'+(temporary?'Nur in dieser Sitzung · ':'')+'Über das Lernarchiv ↗</button>'
+ $('foot').innerHTML='<div class="meter"><div class="bar"><b style="width:'+100*k/activeCards.length+'%"></b></div>'+k+' von '+activeCards.length+' Quizkarten entdeckt</div><button onclick="about()">'+(temporary?'Nur in dieser Sitzung · ':'')+'Über das Lernarchiv ↗</button>'
 }
-function about(){dialog.innerHTML='<div style="max-width:540px;padding:20px"><div class="label">Araceae · Entwurf 11</div><h2>Dein Lernarchiv</h2><p>Bestimme das abgebildete Taxon und ordne es einer Unterfamilie zu. Im Stammbaum trägst du die Unterfamilien zu den gezeigten Gattungen ein. Das Diagramm zeigt eine Auswahl taxonomischer Gruppen. Die Knoten im Stammbaum zeigen gemeinsame Vorfahren. Astlängen sind ohne Zeitmaßstab.</p><br><p>„Heimat“ bezeichnet das natürliche Areal nach Plants of the World Online (Kew), Stand Dezember 2026. Ein Entstehungsort lässt sich daraus nicht ableiten. Bei Gattungen gilt das Areal für alle Arten zusammen. Eingeführte Vorkommen sind Beispiele, kein Beleg für dauerhafte Einbürgerung. Ohne Angabe bleibt der Status außerhalb der Heimat offen. Kultur und Handel zählen getrennt.</p><br><p>Die Bildaufgaben beziehen sich auf die dokumentierten Exemplare. Ähnliche Arten und Gartenhybriden können sich auf Fotos gleichen. Zu jeder Karte findest du Bildnachweise und Literaturhinweise. Die Hauptnamen folgen Kew POWO; abweichende Klassifikationen sind möglich. Eine unabhängige fachliche Einzelprüfung steht noch aus. Bei ähnlichen Arten ist das dokumentierte Exemplar gemeint.</p><br><p>Deine Ergebnisse bleiben in diesem Browser. Beim Löschen der Browserdaten gehen sie verloren.</p><button onclick="dialog.close()">Schließen ×</button></div>';dialog.showModal()}
+function about(){dialog.innerHTML='<div style="max-width:540px;padding:20px"><div class="label">Araceae · Entwurf 12</div><h2>Dein Lernarchiv</h2><p>Bestimme das abgebildete Taxon und ordne es einer Unterfamilie zu. Im Stammbaum trägst du die Unterfamilien zu den gezeigten Gattungen ein. Das Diagramm zeigt eine Auswahl taxonomischer Gruppen. Die Knoten im Stammbaum zeigen gemeinsame Vorfahren. Astlängen sind ohne Zeitmaßstab.</p><br><p>„Heimat“ bezeichnet das natürliche Areal nach Plants of the World Online (Kew), Stand Dezember 2026. Ein Entstehungsort lässt sich daraus nicht ableiten. Bei Gattungen gilt das Areal für alle Arten zusammen. Eingeführte Vorkommen sind Beispiele, kein Beleg für dauerhafte Einbürgerung. Ohne Angabe bleibt der Status außerhalb der Heimat offen. Kultur und Handel zählen getrennt.</p><br><p>Alle eingebundenen Bilddateien sind lokal gespeichert. Die Bildaufgaben beziehen sich auf dokumentierte Exemplare. Ähnliche Arten und Gartenhybriden können sich auf Fotos gleichen. Zu jeder Karte findest du Bildnachweise und Literaturhinweise. Die Hauptnamen folgen Kew POWO; abweichende Klassifikationen sind möglich. Eine unabhängige fachliche Einzelprüfung steht noch aus. Der Katalog trennt aktive Quizkarten von Steckbriefen zum Nachschlagen. Schwer unterscheidbare Arten bleiben im Archiv; sie werden nicht zufällig abgefragt. Für jede Gattung gilt entweder die Gattungsabfrage oder eine Auswahl markanter Arten. Bei monotypischen Gattungen ist der Artname gesucht. Bildbeispiele können auch bei aktiven Karten nicht immer eine vollständige botanische Bestimmung ersetzen. Aroidpedia ist als Bild- und Textreferenz verlinkt; die Quizfotos stammen aus separat lizenzierten Originalquellen.</p><br><p>Deine Ergebnisse bleiben in diesem Browser. Beim Löschen der Browserdaten gehen sie verloren.</p><button onclick="dialog.close()">Schließen ×</button></div>';dialog.showModal()}
 function photoDimensions(w,h){
  if(!w||!h)return [200,1]
  const r=Math.max(.67,Math.min(1.55,w/h))
@@ -71,11 +72,11 @@ function render(){
   }
   $('check').addEventListener('click',verify)
   $('answer').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();verify()}})
-  $('hint').onclick=()=>{q.hint=true;$('clue').textContent=c.hint}
+  $('hint').onclick=()=>{q.hint=true;if(!c.guided)q.usedHint=true;$('clue').textContent=c.hint}
  }
 }
 function question(c){
- return '<div class="label">'+(db.seen[c.id]?'Wiederholung':'Neue Pflanze')+' · '+rank(c)+'</div><h1>Welche '+rank(c)+'<br><i>siehst du?</i></h1><p>'+ (rank(c)==='Art'?'Nenne die Art auf Deutsch oder mit ihrem wissenschaftlichen Namen.':'Nenne die Gattung auf Deutsch oder mit ihrem wissenschaftlichen Namen.')+'</p>'+(c.guided?'<p class="small muted">Vergleichskarte: Nutze zusätzlich die Merkmalsbeschreibung.</p>':'')+'<div class="entry"><input id="answer" aria-label="Deutscher oder wissenschaftlicher Name" autocomplete="off" spellcheck="false" placeholder="'+(rank(c)==='Art'?'Artname':'Gattungsname')+'" required><button type="button" id="check" class="cta">Prüfen '+icon('arrow')+'</button></div><div class="row"><button id="hint">'+icon('hint')+'Hinweis</button><button onclick="reveal(false)">Auflösen →</button></div><div class="notice" id="clue">'+(q.hint?c.hint:'')+'</div><div id="msg" role="status" class="notice"></div>'
+ return '<div class="label">'+(isLearned(c)?'Wiederholung':'Neue Pflanze')+' · '+rank(c)+'</div><h1>Welche '+rank(c)+'<br><i>siehst du?</i></h1><p>'+ (rank(c)==='Art'?'Nenne die Art auf Deutsch oder mit ihrem wissenschaftlichen Namen.':'Nenne die Gattung auf Deutsch oder mit ihrem wissenschaftlichen Namen.')+'</p>'+(c.guided?'<p class="small muted">Vergleichskarte · Die angezeigten Merkmale gehören zur Aufgabe.</p>':'')+'<div class="entry"><input id="answer" aria-label="Deutscher oder wissenschaftlicher Name" autocomplete="off" spellcheck="false" placeholder="'+(rank(c)==='Art'?'Artname':'Gattungsname')+'" required><button type="button" id="check" class="cta">Prüfen '+icon('arrow')+'</button></div><div class="row"><button id="hint">'+icon('hint')+'Hinweis</button><button onclick="reveal(false)">Auflösen →</button></div><div class="notice" id="clue">'+(q.hint?c.hint:'')+'</div><div id="msg" role="status" class="notice"></div>'
 }
 const norm=v=>v.trim().toLowerCase().replace(/\s+/g,' ')
 function distance(a,b){let r=Array.from({length:b.length+1},(_,i)=>i);for(let x of a){let prev=r[0]++;for(let j=1;j<=b.length;j++){let v=r[j];r[j]=Math.min(v+1,r[j-1]+1,prev+(x!==b[j-1]));prev=v}}return r[b.length]}
@@ -93,9 +94,9 @@ function tree(c){
 }
 function choose(i){q.chosen=q.options[i];render()}
 function finish(){
- if(q.step!==1||!q.chosen)return
- let c=q.c,old=db.seen[c.id],named=q.named&&q.clean&&!q.hint,group=q.chosen===c.group,level=named&&group?Math.min(3,(old?.level||0)+1):0
- db.seen[c.id]={named,group,level,due:Date.now()+[1,3,7,21][level]*86400000,pin:false}
+ if(q.step!==1||!q.chosen||q.c.referenceOnly)return
+ let c=q.c,old=isLearned(c)?db.seen[c.id]:null,named=q.named&&q.clean&&!q.usedHint,group=q.chosen===c.group,level=named&&group?Math.min(3,(old?.level||0)+1):0
+ db.seen[c.id]={named,group,level,due:Date.now()+[1,3,7,21][level]*86400000,pin:false,version:c.quizRevision||1}
  db.count++;db.last=c.id;q.step=2;save();render()
 }
 function pin(){let v=db.seen[(detail||q.c).id];v.pin=!v.pin;save();render()}
@@ -104,7 +105,7 @@ function geography(c){
  const p=c.profile
  if(!p)return ''
  const scope=rank(c)==='Gattung'?'der Gattung':'der Art'
- return `<section class="geography"><div class="geoTitle"><div class="label">Heimat ${scope}</div>${link(p.source,'Kew')}</div>
+ return `<section class="geography"><div class="geoTitle"><div class="label">Heimat ${scope}</div><span class="geoSources">${link(p.source,'Kew')}${c.atlas?link(c.atlas,'Aroidpedia · Bildatlas'):''}</span></div>
  <h3>${p.region}</h3><p>${p.native}</p>
  ${p.introduced?`<p class="geoMinor"><strong>Eingeführt</strong> · z. B. ${p.introduced}</p>`:''}
  ${p.cultivation?`<p class="geoMinor"><strong>In Kultur</strong> · ${p.cultivation}</p>`:''}
@@ -113,7 +114,7 @@ function geography(c){
 }
 function facts(c){
  let g=c.name.split(' ')[0],v=db.seen[c.id]
- return '<h1><i>'+c.name+'</i></h1>'+dualName(c)+exampleName(c)+'<div class="small copper">Araceae　›　'+c.group+'　›　'+g+'</div><p class="small">'+c.hint+'</p>'+geography(c)+c.facts.map(f=>'<section class="note"><div class="label">'+f.geltung+'</div><h2>'+f.titel+'</h2><p>'+f.text+'</p></section>').join('')+'<div class="row"><button class="cta" onclick="'+(detail?'showArchive()':'next()')+'">'+(detail?'Zum Archiv':'Nächste Pflanze →')+'</button><button onclick="pin()">'+(v.pin?'✓ Vorgemerkt':'Wiederholen')+'</button></div><details><summary>Literatur und Bildnachweise</summary>'+link('https://www.mobot.org/mobot/research/apweb/genera/araceaegen.html','Systematik')+' · '+link(c.profile?.source||'https://powo.science.kew.org/results?q='+encodeURIComponent(c.name),'Kew · Verbreitung')+(c.profile?.extra?' · '+link(...c.profile.extra):'')+' · '+link('https://en.wikipedia.org/wiki/'+c.name.replaceAll(' ','_'),'Wikipedia')+(c.pages==='–'?'':'<p>Mayo, Bogner & Boyce (1997) · The Genera of Araceae · PDF-Suchseiten '+c.pages+'</p>')+c.facts.flatMap(f=>f.quellen).map(u=>link(u,'Fachquelle')).join(' ')+c.photos.map(([,a,l,u,w],i)=>'<p>'+(i+1)+' · '+link(u,a)+' · '+(w?link(w,l):l)+'</p>').join('')+'Referenzfotos · Darstellung teils beschnitten, Vollansicht verfügbar. Externe Bilder können eine Internetverbindung benötigen.</details>'
+ return (c.referenceOnly?'<div class="label">Steckbrief · nicht im Zufallsquiz</div><p class="small muted">'+c.referenceReason+'</p>':'')+'<h1><i>'+c.name+'</i></h1>'+dualName(c)+exampleName(c)+'<div class="small copper">Araceae　›　'+c.group+'　›　'+g+'</div><p class="small">'+c.hint+'</p>'+(c.photoCaution?'<p class="small muted">'+c.photoCaution+'</p>':'')+geography(c)+c.facts.map(f=>'<section class="note"><div class="label">'+f.geltung+'</div><h2>'+f.titel+'</h2><p>'+f.text+'</p></section>').join('')+'<div class="row"><button class="cta" onclick="'+(detail?'showArchive()':'next()')+'">'+(detail?'Zum Archiv':'Nächste Pflanze →')+'</button>'+(!c.referenceOnly&&isLearned(c)?'<button onclick="pin()">'+(v?.pin?'✓ Vorgemerkt':'Wiederholen')+'</button>':'')+'</div><details><summary>Literatur und Bildnachweise</summary>'+link('https://www.mobot.org/mobot/research/apweb/genera/araceaegen.html','Systematik')+' · '+link(c.profile?.source||'https://powo.science.kew.org/results?q='+encodeURIComponent(c.name),'Kew · Verbreitung')+(c.profile?.extra?' · '+link(...c.profile.extra):'')+' · '+link('https://en.wikipedia.org/wiki/'+c.name.replaceAll(' ','_'),'Wikipedia')+(c.pages==='–'?'':'<p>Mayo, Bogner & Boyce (1997) · The Genera of Araceae · PDF-Suchseiten '+c.pages+'</p>')+c.facts.flatMap(f=>f.quellen).map(u=>link(u,'Fachquelle')).join(' ')+c.photos.map(([,a,l,u,w],i)=>'<p>'+(i+1)+' · '+link(u,a)+' · '+(w?link(w,l):l)+'</p>').join('')+'Referenzfotos · lokale Kopien teils verkleinert bzw. komprimiert; Darstellung teils beschnitten, Vollansicht verfügbar.</details>'
 }
 function openCard(i){
  startCard(cards[i]);window.scrollTo(0,0)
@@ -121,13 +122,13 @@ function openCard(i){
 let query='',trait='',rankFilter=''
 function gallery(){
  const k=known()
- main.innerHTML=`<section class="panel catalogue"><div class="label">Sammlung · ${groups.length} Unterfamilien · ${cards.filter(c=>rank(c)==='Art').length} Artkarten · ${cards.filter(c=>rank(c)==='Gattung').length} Gattungskarten</div>
- <div class="row"><h1>Dein <i>Archiv</i></h1><div class="lookup"><input type="search" id="searchCards" placeholder="Name oder Heimat suchen" aria-label="Name oder ursprüngliches Verbreitungsgebiet"><select id="rankFilter" aria-label="Abfragetyp filtern"><option value="">Arten und Gattungen</option><option value="Art">Nur Arten</option><option value="Gattung">Nur Gattungen</option></select><select id="trait" aria-label="Lebensraum und Wuchs filtern"><option value="">Alle Merkmale</option>${[...new Set(cards.flatMap(c=>c.profile?.traits||[]))].sort().map(t=>`<option>${t}</option>`).join('')}</select></div></div>
- <p class="small">${k.length} von ${cards.length} entdeckt · ${k.filter(c=>db.seen[c.id].named).length} ohne Hilfe erkannt · ${k.filter(c=>db.seen[c.id].group).length} richtig eingeordnet</p>
+ main.innerHTML=`<section class="panel catalogue"><div class="label">Sammlung · ${groups.length} Unterfamilien · ${activeCards.filter(c=>rank(c)==='Art').length} Artquiz · ${activeCards.filter(c=>rank(c)==='Gattung').length} Gattungsquiz</div>
+ <div class="row"><h1>Dein <i>Archiv</i></h1><div class="lookup"><input type="search" id="searchCards" placeholder="Name oder Heimat suchen" aria-label="Name oder ursprüngliches Verbreitungsgebiet"><select id="rankFilter" aria-label="Abfragetyp filtern"><option value="">Alle Karten</option><option value="quiz">Nur Quizkarten</option><option value="Art">Nur Artquiz</option><option value="Gattung">Nur Gattungsquiz</option><option value="reference">Nur Steckbriefe</option></select><select id="trait" aria-label="Lebensraum und Wuchs filtern"><option value="">Alle Merkmale</option>${[...new Set(cards.flatMap(c=>c.profile?.traits||[]))].sort().map(t=>`<option>${t}</option>`).join('')}</select></div></div>
+ <p class="small">${k.length} von ${activeCards.length} Quizkarten entdeckt · ${cards.length-activeCards.length} zusätzliche Steckbriefe · ${k.filter(c=>db.seen[c.id].named).length} ohne Hilfe erkannt · ${k.filter(c=>db.seen[c.id].group).length} richtig eingeordnet</p>
  <div class="chips">${['',...groups.slice().sort()].map(g=>`<button class="pill" data-g="${g}">${g||'Alle'} · ${cards.filter(c=>!g||c.group===g).length}</button>`).join('')}</div>
- <div class="row"><span id="matches" role="status"></span><span class="muted small">Bild wählen und üben · ✓ entdeckt</span></div>
+ <div class="row"><span id="matches" role="status"></span><span class="muted small">Bild wählen · Quiz oder Steckbrief · ✓ entdeckt</span></div>
  <div id="collection" class="grid"></div>
- ${k.length===cards.length?'<details><summary>Alle Karten entdeckt · Katalog erweitern</summary>Ergänze nach KATALOG.md fünf weitere Karten aus unterrepräsentierten Gruppen. Prüfe Quellen, Fotomerkmale, Lizenzen und Dubletten. Behalte alle IDs bei.</details>':''}</section>`
+ ${k.length===activeCards.length?'<details><summary>Alle Karten entdeckt · Katalog erweitern</summary>Ergänze nach KATALOG.md fünf weitere Karten aus unterrepräsentierten Gruppen. Prüfe Quellen, Fotomerkmale, Lizenzen und Dubletten. Behalte alle IDs bei.</details>':''}</section>`
  $('rankFilter').value=rankFilter
  $('rankFilter').onchange=e=>{rankFilter=e.target.value;fillGallery()}
  $('trait').value=trait
@@ -138,10 +139,10 @@ function gallery(){
  fillGallery()
 }
 function fillGallery(){
- const subset=cards.filter(c=>(!filter||filter===c.group)&&(!rankFilter||rank(c)===rankFilter)&&(!trait||c.profile?.traits.includes(trait))&&[c.name,...c.de,...c.aliases,c.exemplar||'',c.profile?.native||"",c.profile?.region||""].some(n=>nameKey(n).includes(nameKey(query)))).sort((a,b)=>a.name.localeCompare(b.name,'de'))
+ const subset=cards.filter(c=>(!filter||filter===c.group)&&(!rankFilter||(rankFilter==='reference'?c.referenceOnly:!c.referenceOnly&&(rankFilter==='quiz'||rank(c)===rankFilter)))&&(!trait||c.profile?.traits.includes(trait))&&[c.name,...c.de,...c.aliases,...(c.spellings||[]),c.exemplar||'',c.profile?.native||"",c.profile?.region||""].some(n=>nameKey(n).includes(nameKey(query)))).sort((a,b)=>a.name.localeCompare(b.name,'de'))
  main.querySelectorAll('[data-g]').forEach(btn=>btn.setAttribute('aria-pressed',String(filter===btn.dataset.g)))
  $('matches').textContent=subset.length===1?'1 Karte':subset.length+' Karten'
- $('collection').innerHTML=subset.map(c=>`<div class="specimen"><button class="tile" onclick="openCard(${cards.indexOf(c)})" aria-label="${c.name} üben"><span class="portrait"><img referrerpolicy="no-referrer" src="${c.photos[0][0]}" alt="">${db.seen[c.id]?'<b>✓</b>':''}</span><i>${c.name}</i><small>${c.de[0]||c.group}</small></button>${db.seen[c.id]?'<button class="read" onclick="detail=cards['+cards.indexOf(c)+'];photo=0;render();window.scrollTo(0,0)">Wissen ↗</button>':''}</div>`).join('')||'<p>Keine passende Karte. <button class="copper" onclick="document.getElementById(\'archive\').click()">Filter zurücksetzen</button></p>'
+ $('collection').innerHTML=subset.map(c=>`<div class="specimen"><button class="tile" onclick="openCard(${cards.indexOf(c)})" aria-label="${c.name} ${c.referenceOnly?'nachschlagen':'üben'}"><span class="portrait"><img referrerpolicy="no-referrer" src="${c.photos[0][0]}" alt="">${isLearned(c)?'<b>✓</b>':''}</span><i>${c.name}</i><small>${c.referenceOnly?'Steckbrief · '+c.group:c.de[0]||c.group}</small></button>${!c.referenceOnly&&isLearned(c)?'<button class="read" onclick="detail=cards['+cards.indexOf(c)+'];photo=0;render();window.scrollTo(0,0)">Wissen ↗</button>':''}</div>`).join('')||'<p>Keine passende Karte. <button class="copper" onclick="document.getElementById(\'archive\').click()">Filter zurücksetzen</button></p>'
 }
 const types={Gymnostachydoideae:'Gymnostachys',Orontioideae:'Orontium',Lemnoideae:'Lemna',Lasioideae:'Lasia',Pothoideae:'Pothos',Monsteroideae:'Monstera',Zamioculcadoideae:'Zamioculcas',Aroideae:'Arum'}
 const genus=c=>c.name.split(' ')[0]
@@ -188,7 +189,7 @@ function practice(mode = practiceMode, reset = false){
  const found = known()
  if(!mode || !found.length) mode = 'all'
  practiceMode = mode
- const pool = mode === 'found' ? found : cards
+ const pool = mode === 'found' ? found : activeCards
  const key = (found.length ? mode : 'starter') + pool.map(c=>c.id).join(',')
  if(reset || key !== practiceKey){
   practiceKey=key
@@ -209,7 +210,7 @@ function practice(mode = practiceMode, reset = false){
   <p>Trage zu jeder Bildgruppe die passende Unterfamilie ein. Bewege den Mauszeiger über ein Foto oder tippe es an, um die Gattung zu sehen.</p>
   <div class="chips">
   ${found.length?`<button class="pill" aria-pressed="${mode==='found'}" onclick="practice('found')">Entdeckt · ${found.length}</button>`:''}
-  <button class="pill" aria-pressed="${mode==='all'}" onclick="practice('all')">Gesamter Katalog · ${cards.length}</button></div>
+  <button class="pill" aria-pressed="${mode==='all'}" onclick="practice('all')">Alle Quizkarten · ${activeCards.length}</button></div>
   ${!found.length?'<p class="small">Du übst mit dem ganzen Katalog. Nach deiner ersten abgeschlossenen Lernkarte kannst du nur mit deinen Entdeckungen üben.</p>':''}
   <div class="treeKey"><span><em>◆</em> Namensgebende Gattung</span><span><b>◯</b> Tribus Areae</span>${rotating?`<span>Max. 10 Gattungen · Wechsel alle 10 s</span><button class="copper" id="rotate" onclick="switchRotation()">${paused?'Wechsel starten':'Wechsel pausieren'}</button>`:''}</div>
   <div class="branches" id="lineage"><span id="familyRoot">Araceae</span><svg id="edges" aria-hidden="true"></svg><div>
@@ -426,10 +427,10 @@ function exampleName(c){return c.exemplar?'<p class="small muted">Bildbeispiel �
 function dualName(c){return c.de?.length?'<div class="common">'+c.de[0]+'</div>':''}
 function nameKey(s){return norm(s).replace(/ß/g,'ss').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/[‐‑–— -]/g,'')}
 function matches(c,a){
- const names=[c.name,...c.aliases,...(c.de||[])]
+ const names=[c.name,...c.aliases,...(c.de||[]),...(c.spellings||[])]
  if(names.some(s=>nameKey(s)===nameKey(a)))return true
  if(rank(c)==='Gattung'){
-  return a.startsWith(norm(c.name)+' ')||cards.some(t=>t.name.startsWith(c.name+' ')&&t.de?.some(n=>nameKey(n)===nameKey(a)))
+  return a.startsWith(norm(c.name)+' ')||cards.some(t=>t.name.startsWith(c.name+' ')&&[t.name,...t.aliases,...(t.de||[]),...(t.spellings||[])].some(n=>nameKey(n)===nameKey(a)))
  }
  return false
 }
